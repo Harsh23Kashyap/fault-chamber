@@ -35,7 +35,18 @@ Initial whole-document axe 4.10 checks, with no selector exclusions:
 
 The incomplete checks are retained, including overlapping/obscured nodes and SVG labels. Zero reported violations is not proof of zero accessibility defects or complete WCAG conformance. Root separately measured 26 declared enabled text/panel color pairs; all passed, minimum 4.728369:1. That palette check does not resolve every obscured-node layout question.
 
-Code inspection found that the copied source-dialog instruction used `sr-only` without this stylesheet defining it. The standard visually hidden hint rule was added while retaining `aria-describedby`. The final disclosure also states that all 24 authored blocker cases were already native-correct, and the phone illustration’s small vote labels were enlarged. Relevant final native/axe checks are pending after these small changes; earlier observations are preserved as the initial cohort.
+Code inspection found that the copied source-dialog instruction used `sr-only` without this stylesheet defining it. The standard visually hidden hint rule was added while retaining `aria-describedby`. The final disclosure also states that all 24 authored blocker cases were already native-correct, and the phone illustration’s small vote labels were enlarged. Earlier observations are preserved as the initial cohort.
+
+The final runtime HTML SHA-256 is `89a334a1cbe4059ef89e1205ee2470bcdd471e9bd1007fc4e43eb9c17a854984`. Root reloaded the actual main page and checked the relevant final states:
+
+| Final observed state | Violations | Passing rules | Incomplete contrast nodes |
+| --- | ---: | ---: | ---: |
+| 1440px, 100% text, dark | 0 | 43 | 20 |
+| 390px, 100% text | 0 | 43 | 3 |
+| 390px, 250% text, expanded | 0 | 50 | 40 |
+| 390×950px, 250% text, source dialog | 0 | 20 | 0 |
+
+The final 390px documents remained 390px wide with 18px or 45px body text and no observed overflow or console error. The final source native Shift+Tab → Back → Cancel flow passed with Back active/reachable. The initial light/tablet/editor, storage, reduced-motion and primary-control observations remain separately scoped; app JavaScript and palette were unchanged by the final hint/copy/illustration adjustment.
 
 No spoken VoiceOver or other screen-reader session, physical-device test, OS reduced-motion toggle, print/PDF roundtrip, clipboard/download roundtrip or every editing-menu option is claimed. The source keyboard flow and accessibility semantics are distinct from spoken-reader validation.
 

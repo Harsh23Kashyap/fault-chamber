@@ -1,6 +1,6 @@
 # Fault Chamber UI review
 
-Audited 28 November 2026 against UI-SPEC.md and the current UI six-pillar/Unslop guidance. Evidence includes the actual native full-page light image, dark workbench image and 390px/250% geometry/control records. Native browser testing and the fixed local scientific proof are separate. Final hint/disclosure refresh, public performance and deployment remain pending.
+Audited 28 November 2026 against UI-SPEC.md and the current UI six-pillar/Unslop guidance. Evidence includes the actual native full-page light image, dark workbench image and 390px/250% geometry/control records. Native browser testing and the fixed local scientific proof are separate. The final hint/disclosure runtime passed the relevant repeated native checks; public performance and deployment remain pending.
 
 | Pillar | Score | Finding |
 | --- | ---: | --- |
@@ -15,7 +15,7 @@ Overall: **19/24**. No observed blocker in the tested primary flows. This score 
 
 ## Priority refinements and resolved issues
 
-1. The source hint lacked a visually hidden definition in style.css. The standard `sr-only` rule now preserves its assistive instruction without occupying the editor layout; the relevant final source scan is pending.
+1. The source hint lacked a visually hidden definition in style.css. The standard `sr-only` rule now preserves its assistive instruction without occupying the editor layout. Final 390×950px/250% source scan: zero violations, 20 passing rules, zero incompletes; native Shift+Tab/Back/Cancel passed.
 2. The method disclosure now states that all 24 authored blocker cases were already correct for the untuned context control. That prevents the paper motivation from being read as a measured anti-jamming gain.
 3. Compact mode deliberately suppresses the dense route diagram, disables inapplicable replay and retains the actual group-count caption/source labels. A future dedicated compact diagram could restore more of the visual mechanism; it must keep readable text and the same saved outputs. The small introductory SVG vote labels have been enlarged for the normal phone view.
 
@@ -33,6 +33,6 @@ Humanizer’s formal documentation mode was used for the visible prose. It prese
 
 ## Coverage and credit
 
-Reviewed frontend sources: template.html, style.css, app.js, build.py, editor.html, icon.svg, ASSETS.md, the font manifests/notices and UI-SPEC.md. The prepared page’s real element IDs and three inline scripts passed static parsing/syntax checks. Full native interaction and axe observations are in the public QUALITY record; raw evidence remains private. Performance and public-host checks have not yet been measured.
+Reviewed frontend sources: template.html, style.css, app.js, build.py, editor.html, icon.svg, ASSETS.md, the font manifests/notices and UI-SPEC.md. The prepared page’s real element IDs and three inline scripts passed static parsing/syntax checks. Final runtime `89a334a1cbe4059ef89e1205ee2470bcdd471e9bd1007fc4e43eb9c17a854984` passed repeated 1440px/100%, 390px/100%, 390px/250% expanded and phone-large-source checks, preserving their unresolved contrast nodes. Full native interaction and axe observations are in the public QUALITY record; raw evidence remains private. Performance and public-host checks have not yet been measured.
 
 Standalone Unslop: Damir Sokolovsky (@heydamir), https://github.com/heydamir/unslop, CC BY 4.0, revision 620163eedb3529d9cd23a3994ed8d287d06f760d. Also applied current local UI normal/spec/audit guidance, Clean Slop, Humanizer and npx ui-skills@0.2.4 with ibelick/fixing-accessibility and ibelick/fixing-motion-performance.
