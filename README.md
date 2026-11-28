@@ -2,6 +2,8 @@
 
 An interactive companion to a local study of repeated pages, source grouping and appropriate abstention. The proposed publisher-grouping rule lost to a simpler single-source-aware control: both answered 40/40 answerable reserved cases correctly, but appropriate abstention was 22/32 versus 29/32. The prespecified target was missed by 10.9375 percentage points against the strongest control.
 
+[Open the hosted evidence explorer](https://harsh23kashyap.github.io/fault-chamber/) · [Code and recorded results](https://github.com/Harsh23Kashyap/fault-chamber)
+
 Read [FINDINGS.md](FINDINGS.md) for the negative result, the narrow same-owner-copy effect and its limits. The ownership application changes a predeclared grouping sidecar over the same recorded model outputs; it does not make extra model calls or authenticate real sources.
 
 ## Reproduce or inspect
@@ -34,4 +36,4 @@ This is a bounded owned-data mechanism study and application, not a full origina
 
 The [frozen protocol](PROTOCOL.md), [claim ledger](CLAIMS.md), [historical reading ledger](SOURCE_COVERAGE.md) and [third-party notices](THIRD_PARTY_NOTICES.md) provide the details. The reading ledger predates scoring; current completion is reported in FINDINGS and EXECUTION. The website visibly credits Codex assistance.
 
-The website/repository release is being prepared for explicit public-scope review. No outreach email or application claim follows automatically from these results.
+The reviewed public release is hosted on GitHub Pages. Official single-run PageSpeed Insights measured performance 99 on mobile and 100 on desktop, with the measured implementation, native/automated accessibility limits and artifact byte boundary recorded in [QUALITY.md](QUALITY.md). No outreach email or application claim follows automatically from these results.

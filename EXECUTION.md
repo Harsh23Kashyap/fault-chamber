@@ -17,3 +17,11 @@ The exact local environment is in `inputs/runtime.json` and `requirements.lock`:
 Full local validation reconstructs tokenizer inputs and the recorded native/scalar evidence. Public website builds instead recount saved receipts/decisions and rehash the original successful local proofs. They do not load model weights or remeasure the original native calls. Browser review, accessibility, performance and public delivery are later evidence states recorded separately in QUALITY.md.
 
 The immutable reading ledger was written during intake and therefore retains its historical pre-run wording. This execution record reports the subsequent actual run without rewriting its sealed bytes.
+
+## Public delivery
+
+After explicit 99-path/public-history review, the measured implementation `96c6b1d1d329ef11309aaa5af6a336d1ed0dfb3d` was published to the owned public `Harsh23Kashyap/fault-chamber` repository and GitHub Pages. CI run `46170967730` passed build/deploy, all 56 authored tests, Ruff, Node syntax and the full saved-output scalar/receipt/primary/bootstrap/ownership recount. No model or scientific input was rerun or changed.
+
+All seven hosted runtime assets were HTTP 200 and byte-identical to that run’s actual CI artifact. The public HTML SHA-256 is `66790698bc3212f2ed7f3935dd36f1aa47b7397431508875a337d6db44fc8735`; local native prepublication HTML is `89a334a1cbe4059ef89e1205ee2470bcdd471e9bd1007fc4e43eb9c17a854984`. Exactly three derived display floats differ between Mac and Linux by at most 5.55e−17, all with identical frozen policy quantization. All other data fields and non-data HTML/JavaScript/CSS match. The original scientific files remain unchanged.
+
+Official PageSpeed Insights at 23:07:56 IST on 28 November 2026 measured mobile performance 99 and desktop 100, with accessibility, best practices and SEO 100 on both, no CrUX field data. These single lab results and remaining coverage limits are in QUALITY.md. The subsequent delivery documentation commit changes no measured runtime file. No correspondence was sent.

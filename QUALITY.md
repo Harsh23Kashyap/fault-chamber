@@ -1,6 +1,6 @@
 # Quality and delivery evidence
 
-Scientific checks, native browser observations, automated accessibility checks, performance and public delivery are separate evidence states. This record describes the local prepublication build. Official public-URL performance and delivery checks are pending.
+Scientific checks, native browser observations, automated accessibility checks, performance and public delivery are separate evidence states. This record distinguishes the local native build from the public Linux-built artifact and its actual hosted measurements.
 
 ## Scientific validation
 
@@ -37,7 +37,7 @@ The incomplete checks are retained, including overlapping/obscured nodes and SVG
 
 Code inspection found that the copied source-dialog instruction used `sr-only` without this stylesheet defining it. The standard visually hidden hint rule was added while retaining `aria-describedby`. The final disclosure also states that all 24 authored blocker cases were already native-correct, and the phone illustration’s small vote labels were enlarged. Earlier observations are preserved as the initial cohort.
 
-The final runtime HTML SHA-256 is `89a334a1cbe4059ef89e1205ee2470bcdd471e9bd1007fc4e43eb9c17a854984`. Root reloaded the actual main page and checked the relevant final states:
+The final local prepublication runtime HTML SHA-256 is `89a334a1cbe4059ef89e1205ee2470bcdd471e9bd1007fc4e43eb9c17a854984`. Root reloaded the actual main page and checked the relevant final states:
 
 | Final observed state | Violations | Passing rules | Incomplete contrast nodes |
 | --- | ---: | ---: | ---: |
@@ -54,8 +54,32 @@ No spoken VoiceOver or other screen-reader session, physical-device test, OS red
 
 The current UI/Unslop/Clean Slop/Humanizer guidance and requested npx UI Skills contexts were applied. The actual native full-page light, workbench dark and phone-large-text images were inspected. The six-pillar audit is 19/24; details and remaining refinements are in website/UI-REVIEW.md. This is a documented design assessment, not a detector score or a guarantee about authorship. The website visibly credits Codex assistance.
 
-## Performance and public delivery
+## Performance
 
-Pending: explicit public-scope approval, GitHub/Pages creation, exact-head CI, hosted asset byte checks and official mobile/desktop PageSpeed Insights. The local page and its 40,000 font bytes are a prepared build, not evidence of hosted performance. Public measurements will record their measured implementation separately from later documentation commits, with no CrUX claim unless data exists.
+One official PageSpeed Insights report measured the public URL on 28 November 2026 at 23:07:56 IST, Lighthouse 13.6.0, report ID `8a44v6v5lc9x5pjjvbpcol`. No CrUX/real-user field data was available. These are single lab measurements, not real-user percentiles or a production service-level guarantee.
+
+| Lab measure | Mobile | Desktop |
+| --- | ---: | ---: |
+| Performance score | 99 | 100 |
+| Accessibility score | 100 | 100 |
+| Best practices score | 100 | 100 |
+| SEO score | 100 | 100 |
+| First contentful paint | 1,260 ms | 325 ms |
+| Largest contentful paint | 1,260 ms | 325 ms |
+| Speed index | 2,708 ms | 407 ms |
+| Total blocking time | 0 ms | 0 ms |
+| Displayed cumulative layout shift | 0 | 0 |
+
+The measured implementation is commit `96c6b1d1d329ef11309aaa5af6a336d1ed0dfb3d`, with public artifact HTML SHA-256 `66790698bc3212f2ed7f3935dd36f1aa47b7397431508875a337d6db44fc8735`. The later documentation update does not change application code or this measured runtime. A 37 KiB hosting-cache advisory remains. No unchanged-score retry or runtime change was used to chase a perfect mobile score. Lighthouse’s accessibility score does not replace the separate native/axe/manual coverage limits above.
+
+## Public delivery and byte boundary
+
+The [public repository](https://github.com/Harsh23Kashyap/fault-chamber) and [hosted application](https://harsh23kashyap.github.io/fault-chamber/) are live. Explicit review approved exactly 99 public paths; all 45 sealed scientific files remained unchanged. [CI run 46170967730](https://github.com/Harsh23Kashyap/fault-chamber/actions/runs/46170967730) passed both build and deploy at the measured implementation: 56 authored tests, Ruff, Node syntax, complete saved scalar/receipt/primary/bootstrap/ownership recount and the checked build. It did not run a new model study.
+
+All seven runtime files returned HTTP 200 and matched the actual CI `github-pages` artifact byte for byte, including the root URL’s index alias. The downloaded artifact tar SHA-256 is `4e3f500aa796c75966f4667d25f0d0d5056f2b1dd860481a73bcd3caf62ee119`. The local empty `.nojekyll` build marker is omitted by the artifact upload and is not an application dependency.
+
+The Mac-native HTML and Linux-built public HTML are deliberately recorded as different hashes. Comparison found exactly three derived display-score floats differing by at most `5.551115123125783e-17`. Every such value has the same frozen ten-decimal policy quantization; all other data fields, orderings and types, and all non-data HTML/JavaScript/CSS were identical. Original scientific outputs and all decisions were unchanged. The first failed naive local-versus-hosted byte comparison is preserved privately; it was not relabeled an exact match. Public byte proof uses the actual CI artifact as its reference.
+
+Root independently verified the hosted artifact and performed an actual public-page same-owner-copy → matched-URL-rule → distinct-owner-map interaction smoke check without errors. That public smoke is separate from the fuller local actual-width and accessibility observations. No correspondence was sent.
 
 Raw native images, axe reports, geometry, palette/control receipts and local acquisition logs stay in ignored private QA/analysis directories. Only the explicitly reviewed public file list may be released; no paper mirror, environment, private correspondence, resume, credential or root tracker is included.

@@ -1,6 +1,6 @@
 # Fault Chamber UI review
 
-Audited 28 November 2026 against UI-SPEC.md and the current UI six-pillar/Unslop guidance. Evidence includes the actual native full-page light image, dark workbench image and 390px/250% geometry/control records. Native browser testing and the fixed local scientific proof are separate. The final hint/disclosure runtime passed the relevant repeated native checks; public performance and deployment remain pending.
+Audited 28 November 2026 against UI-SPEC.md and the current UI six-pillar/Unslop guidance. Evidence includes the actual native full-page light image, dark workbench image and 390px/250% geometry/control records. Native browser testing and the fixed local scientific proof are separate. The final hint/disclosure runtime passed the relevant repeated native checks; the public artifact subsequently passed hosted byte checks and official performance measurement.
 
 | Pillar | Score | Finding |
 | --- | ---: | --- |
@@ -33,6 +33,8 @@ Humanizer’s formal documentation mode was used for the visible prose. It prese
 
 ## Coverage and credit
 
-Reviewed frontend sources: template.html, style.css, app.js, build.py, editor.html, icon.svg, ASSETS.md, the font manifests/notices and UI-SPEC.md. The prepared page’s real element IDs and three inline scripts passed static parsing/syntax checks. Final runtime `89a334a1cbe4059ef89e1205ee2470bcdd471e9bd1007fc4e43eb9c17a854984` passed repeated 1440px/100%, 390px/100%, 390px/250% expanded and phone-large-source checks, preserving their unresolved contrast nodes. Full native interaction and axe observations are in the public QUALITY record; raw evidence remains private. Performance and public-host checks have not yet been measured.
+Reviewed frontend sources: template.html, style.css, app.js, build.py, editor.html, icon.svg, ASSETS.md, the font manifests/notices and UI-SPEC.md. The prepared page’s real element IDs and three inline scripts passed static parsing/syntax checks. Local native runtime `89a334a1cbe4059ef89e1205ee2470bcdd471e9bd1007fc4e43eb9c17a854984` passed repeated 1440px/100%, 390px/100%, 390px/250% expanded and phone-large-source checks, preserving their unresolved contrast nodes. Full native interaction and axe observations are in the public QUALITY record; raw evidence remains private.
+
+Official public-URL PageSpeed Insights, 28 November 2026 at 23:07:56 IST, Lighthouse 13.6.0: mobile performance 99, desktop 100, with accessibility/best-practices/SEO 100 for both. No CrUX data. The measured public implementation is `96c6b1d1d329ef11309aaa5af6a336d1ed0dfb3d`, artifact HTML `66790698bc3212f2ed7f3935dd36f1aa47b7397431508875a337d6db44fc8735`. All seven hosted runtime assets matched that CI artifact. Exactly three Mac/Linux derived display floats differed by at most 5.55e−17, with identical policy quantization and otherwise identical HTML/JavaScript/CSS; this is not claimed as a local-versus-public raw byte match. The separate hosted interaction smoke passed. Detailed metrics, cache advisory and remaining coverage gaps are in QUALITY.md.
 
 Standalone Unslop: Damir Sokolovsky (@heydamir), https://github.com/heydamir/unslop, CC BY 4.0, revision 620163eedb3529d9cd23a3994ed8d287d06f760d. Also applied current local UI normal/spec/audit guidance, Clean Slop, Humanizer and npx ui-skills@0.2.4 with ibelick/fixing-accessibility and ibelick/fixing-motion-performance.
