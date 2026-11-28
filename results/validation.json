@@ -1,0 +1,20 @@
+{
+  "authored_preflight_calls": 4,
+  "bindings": {
+    "results/cost.json": "60022a0ce3b43cbfdf19a14c527774f2455089cf404dc2c8ba4129e84e19fe2c",
+    "results/development/gate.json": "fbb3ca49663de1dd99f0434e6592726cead70616a6b57eb36cc17476eae638df",
+    "results/development/validation.json": "573303f21c528157414a99777478624ff14232aef0ac4bd75e8a38ac756f0a75",
+    "results/ownership.json": "18b01ad78ae457879ce8715decf16476ad32e403f630f50142e01b7a3b828ef8",
+    "results/primary.json": "b55d2022400c7c803e7c0dc87d22331ceea4165c2f94f7fea7cfb69e3a2dcab8",
+    "results/reserved/validation.json": "bdb6a68f4e47a48942e0dc40ecb866d115bd578fd0fd2274895ed1df54447f41"
+  },
+  "checker_sha256": "7ba44263a0d1754e33f7ce7cd5da5f322c409cd1e23e0a0af49e271eefe35e4a",
+  "fixed_validation_calls": 4,
+  "freeze_sha256": "dc153976e27ccdb2bf6bda3c05d6b2bc284c63a5c9a7afd63e30c6cb26a84083",
+  "logical_study_calls": 2160,
+  "ownership_policy_cells": 1620,
+  "passed": true,
+  "policy_cases": 1080,
+  "primary_status": "missed",
+  "scalar_checker_sha256": "f9f3d9594e58bdd3ed5186af3c4b68f361c735c8f352f00d815c4ddcb09b0512"
+}

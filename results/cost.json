@@ -1,0 +1,13 @@
+{
+  "authored_preflight_calls": 4,
+  "context_calls_per_case": 4,
+  "document_calls_per_case": 16,
+  "fixed_validation_calls": 4,
+  "logical_study_calls": 2160,
+  "observed_study_forwards": 2160,
+  "ownership_additional_calls": 0,
+  "ownership_policy_cells": 1620,
+  "scope": "Shared-bank descriptive costs; no isolated runtime or deployment speedup comparison",
+  "shared_machine_native_ms": 333205.00519205595,
+  "study_input_tokens": 553456
+}

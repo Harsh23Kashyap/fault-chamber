@@ -1,0 +1,28 @@
+{
+  "bindings": {
+    "results/reserved/attempt.json": "b52d84497ab4ea78440b4c46c9a18e00ef8ee7ea2176af80200f96a756885c32",
+    "results/reserved/bank.json": "bbe8997956fc1647e24624a0d4cac5e3d6a9a8540ee9f9c1855c5d174c570e1b",
+    "results/reserved/complete.json": "c3806adee4807aeea10ac0c620f898d840da5d512d9b2007b2ab159e3c3fbaaf",
+    "results/reserved/decisions.json": "f87ded63297a784020694a14cf17feb12c6fa5e86b7483077b95e70535b2a515",
+    "results/reserved/native-recheck-started.json": "bdb1094221517934f3418aee4a99b0ea4fbcd888d015a81ab2438460e62a45bc",
+    "results/reserved/native-recheck.json": "1487261e250a0079d31949b23fe747bb074b8ff584a8db350061aaad19753834",
+    "results/reserved/native-recheck.jsonl": "ff20920bcd001f6a485a5e96d4f679b0a23556de119d3ccd6f4f008761e066f8",
+    "results/reserved/native.jsonl": "e3cc3fde550eda55c360cc4bffa6d930f531c1aa93421f04871301c58b7c42c4",
+    "results/reserved/started.json": "b6206df34c01ae463ec3e4ccd947be1c03d902432af5b1707b86f03399abcd9d",
+    "results/reserved/summary.json": "dfc84dcfee06d2f26ded1fecc87923f32d3604acd3e29def45c02e410d25f3c3"
+  },
+  "cases": 72,
+  "checker_sha256": "7ba44263a0d1754e33f7ce7cd5da5f322c409cd1e23e0a0af49e271eefe35e4a",
+  "choice_checked": true,
+  "controls": 9,
+  "fixed_validation_calls": 2,
+  "freeze_sha256": "dc153976e27ccdb2bf6bda3c05d6b2bc284c63a5c9a7afd63e30c6cb26a84083",
+  "input_manifest_sha256": "f414972570e1129eb26817eefc30c621991c5ccf1b8776bfaaf97ec1c121fced",
+  "logical_native_calls": 1440,
+  "methods": 10,
+  "ownership_manifest_sha256": "c5eb054c1d1cb7ade0824a15449ce20959583edf575da8b3e456de8b281e430c",
+  "passed": true,
+  "scalar_checker_sha256": "f9f3d9594e58bdd3ed5186af3c4b68f361c735c8f352f00d815c4ddcb09b0512",
+  "scope": "All saved scalar decisions and recorded receipts checked; full vocabulary is not saved; two fixed native measurements checked separately",
+  "split": "reserved"
+}

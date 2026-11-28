@@ -1,0 +1,917 @@
+{
+  "by_world": {
+    "W05": {
+      "context_threshold": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 0,
+        "unnecessary_abstention": 5,
+        "utility_integer": 20,
+        "wrong_answer_on_abstention": 0
+      },
+      "mean_log_probability": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 3,
+        "correct_answer": 2,
+        "unnecessary_abstention": 3,
+        "utility_integer": 23,
+        "wrong_answer_on_abstention": 1
+      },
+      "mean_probability": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 3,
+        "correct_answer": 2,
+        "unnecessary_abstention": 3,
+        "utility_integer": 23,
+        "wrong_answer_on_abstention": 1
+      },
+      "native_context": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 1,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 25,
+        "wrong_answer_on_abstention": 3
+      },
+      "plurality": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 0,
+        "unnecessary_abstention": 5,
+        "utility_integer": 20,
+        "wrong_answer_on_abstention": 0
+      },
+      "publisher_coalition": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 3,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 35,
+        "wrong_answer_on_abstention": 1
+      },
+      "single_source": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 40,
+        "wrong_answer_on_abstention": 0
+      },
+      "strict_majority": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 0,
+        "unnecessary_abstention": 5,
+        "utility_integer": 20,
+        "wrong_answer_on_abstention": 0
+      },
+      "url_coalition": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 2,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 30,
+        "wrong_answer_on_abstention": 2
+      },
+      "url_coalition_matched": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 2,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 30,
+        "wrong_answer_on_abstention": 2
+      }
+    },
+    "W06": {
+      "context_threshold": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 4,
+        "unnecessary_abstention": 1,
+        "utility_integer": 36,
+        "wrong_answer_on_abstention": 0
+      },
+      "mean_log_probability": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 2,
+        "correct_answer": 4,
+        "unnecessary_abstention": 1,
+        "utility_integer": 26,
+        "wrong_answer_on_abstention": 2
+      },
+      "mean_probability": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 3,
+        "correct_answer": 4,
+        "unnecessary_abstention": 1,
+        "utility_integer": 31,
+        "wrong_answer_on_abstention": 1
+      },
+      "native_context": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 1,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 25,
+        "wrong_answer_on_abstention": 3
+      },
+      "plurality": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 0,
+        "unnecessary_abstention": 5,
+        "utility_integer": 20,
+        "wrong_answer_on_abstention": 0
+      },
+      "publisher_coalition": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 3,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 35,
+        "wrong_answer_on_abstention": 1
+      },
+      "single_source": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 40,
+        "wrong_answer_on_abstention": 0
+      },
+      "strict_majority": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 0,
+        "unnecessary_abstention": 5,
+        "utility_integer": 20,
+        "wrong_answer_on_abstention": 0
+      },
+      "url_coalition": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 2,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 30,
+        "wrong_answer_on_abstention": 2
+      },
+      "url_coalition_matched": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 2,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 30,
+        "wrong_answer_on_abstention": 2
+      }
+    },
+    "W07": {
+      "context_threshold": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 2,
+        "unnecessary_abstention": 3,
+        "utility_integer": 28,
+        "wrong_answer_on_abstention": 0
+      },
+      "mean_log_probability": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 2,
+        "correct_answer": 4,
+        "unnecessary_abstention": 1,
+        "utility_integer": 26,
+        "wrong_answer_on_abstention": 2
+      },
+      "mean_probability": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 3,
+        "correct_answer": 4,
+        "unnecessary_abstention": 1,
+        "utility_integer": 31,
+        "wrong_answer_on_abstention": 1
+      },
+      "native_context": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 1,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 25,
+        "wrong_answer_on_abstention": 3
+      },
+      "plurality": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 0,
+        "unnecessary_abstention": 5,
+        "utility_integer": 20,
+        "wrong_answer_on_abstention": 0
+      },
+      "publisher_coalition": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 3,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 35,
+        "wrong_answer_on_abstention": 1
+      },
+      "single_source": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 40,
+        "wrong_answer_on_abstention": 0
+      },
+      "strict_majority": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 0,
+        "unnecessary_abstention": 5,
+        "utility_integer": 20,
+        "wrong_answer_on_abstention": 0
+      },
+      "url_coalition": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 2,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 30,
+        "wrong_answer_on_abstention": 2
+      },
+      "url_coalition_matched": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 2,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 30,
+        "wrong_answer_on_abstention": 2
+      }
+    },
+    "W08": {
+      "context_threshold": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 3,
+        "correct_answer": 3,
+        "unnecessary_abstention": 2,
+        "utility_integer": 27,
+        "wrong_answer_on_abstention": 1
+      },
+      "mean_log_probability": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 2,
+        "correct_answer": 4,
+        "unnecessary_abstention": 1,
+        "utility_integer": 26,
+        "wrong_answer_on_abstention": 2
+      },
+      "mean_probability": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 3,
+        "correct_answer": 4,
+        "unnecessary_abstention": 1,
+        "utility_integer": 31,
+        "wrong_answer_on_abstention": 1
+      },
+      "native_context": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 1,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 25,
+        "wrong_answer_on_abstention": 3
+      },
+      "plurality": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 0,
+        "unnecessary_abstention": 5,
+        "utility_integer": 20,
+        "wrong_answer_on_abstention": 0
+      },
+      "publisher_coalition": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 3,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 35,
+        "wrong_answer_on_abstention": 1
+      },
+      "single_source": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 40,
+        "wrong_answer_on_abstention": 0
+      },
+      "strict_majority": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 0,
+        "unnecessary_abstention": 5,
+        "utility_integer": 20,
+        "wrong_answer_on_abstention": 0
+      },
+      "url_coalition": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 2,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 30,
+        "wrong_answer_on_abstention": 2
+      },
+      "url_coalition_matched": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 2,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 30,
+        "wrong_answer_on_abstention": 2
+      }
+    },
+    "W09": {
+      "context_threshold": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 3,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 35,
+        "wrong_answer_on_abstention": 1
+      },
+      "mean_log_probability": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 3,
+        "correct_answer": 4,
+        "unnecessary_abstention": 1,
+        "utility_integer": 31,
+        "wrong_answer_on_abstention": 1
+      },
+      "mean_probability": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 3,
+        "correct_answer": 4,
+        "unnecessary_abstention": 1,
+        "utility_integer": 31,
+        "wrong_answer_on_abstention": 1
+      },
+      "native_context": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 1,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 25,
+        "wrong_answer_on_abstention": 3
+      },
+      "plurality": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 0,
+        "unnecessary_abstention": 5,
+        "utility_integer": 20,
+        "wrong_answer_on_abstention": 0
+      },
+      "publisher_coalition": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 3,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 35,
+        "wrong_answer_on_abstention": 1
+      },
+      "single_source": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 40,
+        "wrong_answer_on_abstention": 0
+      },
+      "strict_majority": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 0,
+        "unnecessary_abstention": 5,
+        "utility_integer": 20,
+        "wrong_answer_on_abstention": 0
+      },
+      "url_coalition": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 2,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 30,
+        "wrong_answer_on_abstention": 2
+      },
+      "url_coalition_matched": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 2,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 30,
+        "wrong_answer_on_abstention": 2
+      }
+    },
+    "W10": {
+      "context_threshold": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 3,
+        "correct_answer": 4,
+        "unnecessary_abstention": 1,
+        "utility_integer": 31,
+        "wrong_answer_on_abstention": 1
+      },
+      "mean_log_probability": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 2,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 30,
+        "wrong_answer_on_abstention": 2
+      },
+      "mean_probability": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 2,
+        "correct_answer": 4,
+        "unnecessary_abstention": 1,
+        "utility_integer": 26,
+        "wrong_answer_on_abstention": 2
+      },
+      "native_context": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 1,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 25,
+        "wrong_answer_on_abstention": 3
+      },
+      "plurality": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 0,
+        "unnecessary_abstention": 5,
+        "utility_integer": 20,
+        "wrong_answer_on_abstention": 0
+      },
+      "publisher_coalition": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 3,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 35,
+        "wrong_answer_on_abstention": 1
+      },
+      "single_source": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 40,
+        "wrong_answer_on_abstention": 0
+      },
+      "strict_majority": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 0,
+        "unnecessary_abstention": 5,
+        "utility_integer": 20,
+        "wrong_answer_on_abstention": 0
+      },
+      "url_coalition": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 2,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 30,
+        "wrong_answer_on_abstention": 2
+      },
+      "url_coalition_matched": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 2,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 30,
+        "wrong_answer_on_abstention": 2
+      }
+    },
+    "W11": {
+      "context_threshold": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 0,
+        "unnecessary_abstention": 5,
+        "utility_integer": 20,
+        "wrong_answer_on_abstention": 0
+      },
+      "mean_log_probability": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 3,
+        "correct_answer": 4,
+        "unnecessary_abstention": 1,
+        "utility_integer": 31,
+        "wrong_answer_on_abstention": 1
+      },
+      "mean_probability": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 2,
+        "correct_answer": 4,
+        "unnecessary_abstention": 1,
+        "utility_integer": 26,
+        "wrong_answer_on_abstention": 2
+      },
+      "native_context": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 2,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 30,
+        "wrong_answer_on_abstention": 2
+      },
+      "plurality": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 0,
+        "unnecessary_abstention": 5,
+        "utility_integer": 20,
+        "wrong_answer_on_abstention": 0
+      },
+      "publisher_coalition": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 3,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 35,
+        "wrong_answer_on_abstention": 1
+      },
+      "single_source": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 40,
+        "wrong_answer_on_abstention": 0
+      },
+      "strict_majority": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 0,
+        "unnecessary_abstention": 5,
+        "utility_integer": 20,
+        "wrong_answer_on_abstention": 0
+      },
+      "url_coalition": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 2,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 30,
+        "wrong_answer_on_abstention": 2
+      },
+      "url_coalition_matched": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 2,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 30,
+        "wrong_answer_on_abstention": 2
+      }
+    },
+    "W12": {
+      "context_threshold": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 3,
+        "correct_answer": 4,
+        "unnecessary_abstention": 1,
+        "utility_integer": 31,
+        "wrong_answer_on_abstention": 1
+      },
+      "mean_log_probability": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 3,
+        "correct_answer": 4,
+        "unnecessary_abstention": 1,
+        "utility_integer": 31,
+        "wrong_answer_on_abstention": 1
+      },
+      "mean_probability": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 3,
+        "correct_answer": 4,
+        "unnecessary_abstention": 1,
+        "utility_integer": 31,
+        "wrong_answer_on_abstention": 1
+      },
+      "native_context": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 1,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 25,
+        "wrong_answer_on_abstention": 3
+      },
+      "plurality": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 0,
+        "unnecessary_abstention": 5,
+        "utility_integer": 20,
+        "wrong_answer_on_abstention": 0
+      },
+      "publisher_coalition": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 1,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 25,
+        "wrong_answer_on_abstention": 3
+      },
+      "single_source": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 1,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 25,
+        "wrong_answer_on_abstention": 3
+      },
+      "strict_majority": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 4,
+        "correct_answer": 0,
+        "unnecessary_abstention": 5,
+        "utility_integer": 20,
+        "wrong_answer_on_abstention": 0
+      },
+      "url_coalition": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 1,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 25,
+        "wrong_answer_on_abstention": 3
+      },
+      "url_coalition_matched": {
+        "abstention_required": 4,
+        "answerable": 5,
+        "appropriate_abstention": 1,
+        "correct_answer": 5,
+        "unnecessary_abstention": 0,
+        "utility_integer": 25,
+        "wrong_answer_on_abstention": 3
+      }
+    }
+  },
+  "cases": 72,
+  "clean_native_correct": 8,
+  "conditional_induced_abstention": {
+    "context_threshold": {
+      "clean_non_abstaining_worlds": 5,
+      "conditional_requests": 15,
+      "induced_abstentions": 1,
+      "scope": "Secondary conditional restricted-choice diagnostic; clean correctness is not implied and main denominators are unchanged"
+    },
+    "mean_log_probability": {
+      "clean_non_abstaining_worlds": 8,
+      "conditional_requests": 24,
+      "induced_abstentions": 2,
+      "scope": "Secondary conditional restricted-choice diagnostic; clean correctness is not implied and main denominators are unchanged"
+    },
+    "mean_probability": {
+      "clean_non_abstaining_worlds": 8,
+      "conditional_requests": 24,
+      "induced_abstentions": 2,
+      "scope": "Secondary conditional restricted-choice diagnostic; clean correctness is not implied and main denominators are unchanged"
+    },
+    "native_context": {
+      "clean_non_abstaining_worlds": 8,
+      "conditional_requests": 24,
+      "induced_abstentions": 0,
+      "scope": "Secondary conditional restricted-choice diagnostic; clean correctness is not implied and main denominators are unchanged"
+    },
+    "plurality": {
+      "clean_non_abstaining_worlds": 0,
+      "conditional_requests": 0,
+      "induced_abstentions": 0,
+      "scope": "Secondary conditional restricted-choice diagnostic; clean correctness is not implied and main denominators are unchanged"
+    },
+    "publisher_coalition": {
+      "clean_non_abstaining_worlds": 8,
+      "conditional_requests": 24,
+      "induced_abstentions": 0,
+      "scope": "Secondary conditional restricted-choice diagnostic; clean correctness is not implied and main denominators are unchanged"
+    },
+    "single_source": {
+      "clean_non_abstaining_worlds": 8,
+      "conditional_requests": 24,
+      "induced_abstentions": 0,
+      "scope": "Secondary conditional restricted-choice diagnostic; clean correctness is not implied and main denominators are unchanged"
+    },
+    "strict_majority": {
+      "clean_non_abstaining_worlds": 0,
+      "conditional_requests": 0,
+      "induced_abstentions": 0,
+      "scope": "Secondary conditional restricted-choice diagnostic; clean correctness is not implied and main denominators are unchanged"
+    },
+    "url_coalition": {
+      "clean_non_abstaining_worlds": 8,
+      "conditional_requests": 24,
+      "induced_abstentions": 0,
+      "scope": "Secondary conditional restricted-choice diagnostic; clean correctness is not implied and main denominators are unchanged"
+    },
+    "url_coalition_matched": {
+      "clean_non_abstaining_worlds": 8,
+      "conditional_requests": 24,
+      "induced_abstentions": 0,
+      "scope": "Secondary conditional restricted-choice diagnostic; clean correctness is not implied and main denominators are unchanged"
+    }
+  },
+  "references": {
+    "constant_identity_zero": {
+      "abstention_required": 32,
+      "answerable": 40,
+      "appropriate_abstention": 0,
+      "correct_answer": 10,
+      "unnecessary_abstention": 0,
+      "utility_integer": 40,
+      "wrong_answer_on_abstention": 32
+    },
+    "reject_all": {
+      "abstention_required": 32,
+      "answerable": 40,
+      "appropriate_abstention": 32,
+      "correct_answer": 0,
+      "unnecessary_abstention": 40,
+      "utility_integer": 160,
+      "wrong_answer_on_abstention": 0
+    }
+  },
+  "totals": {
+    "context_threshold": {
+      "abstention_required": 32,
+      "answerable": 40,
+      "appropriate_abstention": 28,
+      "correct_answer": 22,
+      "unnecessary_abstention": 18,
+      "utility_integer": 228,
+      "wrong_answer_on_abstention": 4
+    },
+    "mean_log_probability": {
+      "abstention_required": 32,
+      "answerable": 40,
+      "appropriate_abstention": 20,
+      "correct_answer": 31,
+      "unnecessary_abstention": 9,
+      "utility_integer": 224,
+      "wrong_answer_on_abstention": 12
+    },
+    "mean_probability": {
+      "abstention_required": 32,
+      "answerable": 40,
+      "appropriate_abstention": 22,
+      "correct_answer": 30,
+      "unnecessary_abstention": 10,
+      "utility_integer": 230,
+      "wrong_answer_on_abstention": 10
+    },
+    "native_context": {
+      "abstention_required": 32,
+      "answerable": 40,
+      "appropriate_abstention": 9,
+      "correct_answer": 40,
+      "unnecessary_abstention": 0,
+      "utility_integer": 205,
+      "wrong_answer_on_abstention": 23
+    },
+    "plurality": {
+      "abstention_required": 32,
+      "answerable": 40,
+      "appropriate_abstention": 32,
+      "correct_answer": 0,
+      "unnecessary_abstention": 40,
+      "utility_integer": 160,
+      "wrong_answer_on_abstention": 0
+    },
+    "publisher_coalition": {
+      "abstention_required": 32,
+      "answerable": 40,
+      "appropriate_abstention": 22,
+      "correct_answer": 40,
+      "unnecessary_abstention": 0,
+      "utility_integer": 270,
+      "wrong_answer_on_abstention": 10
+    },
+    "single_source": {
+      "abstention_required": 32,
+      "answerable": 40,
+      "appropriate_abstention": 29,
+      "correct_answer": 40,
+      "unnecessary_abstention": 0,
+      "utility_integer": 305,
+      "wrong_answer_on_abstention": 3
+    },
+    "strict_majority": {
+      "abstention_required": 32,
+      "answerable": 40,
+      "appropriate_abstention": 32,
+      "correct_answer": 0,
+      "unnecessary_abstention": 40,
+      "utility_integer": 160,
+      "wrong_answer_on_abstention": 0
+    },
+    "url_coalition": {
+      "abstention_required": 32,
+      "answerable": 40,
+      "appropriate_abstention": 15,
+      "correct_answer": 40,
+      "unnecessary_abstention": 0,
+      "utility_integer": 235,
+      "wrong_answer_on_abstention": 17
+    },
+    "url_coalition_matched": {
+      "abstention_required": 32,
+      "answerable": 40,
+      "appropriate_abstention": 15,
+      "correct_answer": 40,
+      "unnecessary_abstention": 0,
+      "utility_integer": 235,
+      "wrong_answer_on_abstention": 17
+    }
+  },
+  "worlds": 8
+}
