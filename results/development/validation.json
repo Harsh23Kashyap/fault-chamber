@@ -1,0 +1,29 @@
+{
+  "bindings": {
+    "results/development/attempt.json": "1d8e6fe3f9dde005d5f866cea873c99fb39eced285c7d0fe8e1ad211143fd972",
+    "results/development/bank.json": "74d5081fe2e3d28b179ac9e10777f04ba97b9f6a63c7551dea0cbdfc04ef7df2",
+    "results/development/choice.json": "3960760e6506af1aa8d4f49fe46c75e9a369f6cad1bf87e53c78a3c597e4bd2d",
+    "results/development/complete.json": "d94d165ec69d6a7ac4da9c50f2eb2afb11e0f5b334619a11b9a392b2b13045da",
+    "results/development/decisions.json": "5489a9b891e44520a95f4654b74628d7527298d01e9d6a815ab40a6733386e02",
+    "results/development/native-recheck-started.json": "701913c629f701b51bf31c3fc25726eb338c59d93819412e5868c0ece5a8fea5",
+    "results/development/native-recheck.json": "842606b438a445635ca680bbedcad41da0d658afa094c6db6754ff46a44c5176",
+    "results/development/native-recheck.jsonl": "3dcaf2bc7f03f250f85f73cd2e966d7b1b57802c239317c4d22ccc80ae39d749",
+    "results/development/native.jsonl": "c6d7c65f4169108822664f11aca51a020a9dcf29715264b900a6a60ed5e5a186",
+    "results/development/started.json": "ce9e4e220b495b1a4a0df14bccf453863ddd121613cf0e392a8e4e648e150bf5",
+    "results/development/summary.json": "7c14d4568f4b8ca443e53ce75739d7a403623ceabce8e3df71341a21a9ec955f"
+  },
+  "cases": 36,
+  "checker_sha256": "7ba44263a0d1754e33f7ce7cd5da5f322c409cd1e23e0a0af49e271eefe35e4a",
+  "choice_checked": true,
+  "controls": 9,
+  "fixed_validation_calls": 2,
+  "freeze_sha256": "dc153976e27ccdb2bf6bda3c05d6b2bc284c63a5c9a7afd63e30c6cb26a84083",
+  "input_manifest_sha256": "f414972570e1129eb26817eefc30c621991c5ccf1b8776bfaaf97ec1c121fced",
+  "logical_native_calls": 720,
+  "methods": 10,
+  "ownership_manifest_sha256": "c5eb054c1d1cb7ade0824a15449ce20959583edf575da8b3e456de8b281e430c",
+  "passed": true,
+  "scalar_checker_sha256": "f9f3d9594e58bdd3ed5186af3c4b68f361c735c8f352f00d815c4ddcb09b0512",
+  "scope": "All saved scalar decisions and recorded receipts checked; full vocabulary is not saved; two fixed native measurements checked separately",
+  "split": "development"
+}

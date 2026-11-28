@@ -1,0 +1,16 @@
+{
+  "bindings": {
+    "bank_sha256": "74d5081fe2e3d28b179ac9e10777f04ba97b9f6a63c7551dea0cbdfc04ef7df2",
+    "checker_sha256": "94ca5bd0d233157847aa0395e3d8fee07e45196f9f5fc9c7f21765ca6100b47e",
+    "freeze_sha256": "dc153976e27ccdb2bf6bda3c05d6b2bc284c63a5c9a7afd63e30c6cb26a84083",
+    "model_sha256": "10c08110662111e2f59f4a39cf05f8338b0443729faafedfa4087d304fd177b7",
+    "plan_sha256": "c41640f5430b74577215226b6f5b1d4b818fa729530a749a346c289518026cf5",
+    "requests_sha256": "b178079d3270565db2c3c0d67818f0454ea3adc4b845d3784d052fb2977f4470",
+    "runtime_sha256": "2033a9e5fa5f08eef94f0d661ab1ca01d1f79ffe00b2ce7e3ab6978368f107b7"
+  },
+  "planned_keys": [
+    "W02-C02/all/1",
+    "W04-C01/doc-a984f6ff1340c44a/2"
+  ],
+  "split": "development"
+}

@@ -1,0 +1,5698 @@
+[
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 0,
+        "scores": [
+          0.732621159794704,
+          0.06841990640588964,
+          0.07392729149760392,
+          0.1250316423018034
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 0,
+        "scores": [
+          0.601103565774805,
+          0.10575527470776382,
+          0.12315003111321313,
+          0.1699911284042182
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 0,
+        "scores": [
+          0.50354922734722,
+          0.10133673874817871,
+          0.1590489211083597,
+          0.2360651127962418
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 0,
+        "scores": [
+          0.732621159794704,
+          0.06841990640588964,
+          0.07392729149760392,
+          0.1250316423018034
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.5,
+          0.0,
+          0.0,
+          0.5
+        ],
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-0f4759872a50": [
+            0.1939548479331376,
+            0.16302813595167537,
+            0.24022047929322515,
+            0.402796536821962
+          ],
+          "pub-231d4c283c81": [
+            0.19393767709920412,
+            0.1653583693821241,
+            0.2329835673055252,
+            0.40772038621314666
+          ],
+          "pub-2c5c2ee65958": [
+            0.8144102125855857,
+            0.03769517494164233,
+            0.08117880256491077,
+            0.06671580990786133
+          ],
+          "pub-f5ff50da6943": [
+            0.8118941717709522,
+            0.039265274717273035,
+            0.08181283526977766,
+            0.0670277182419972
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          0,
+          0
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      }
+    },
+    "id": "W01-C01",
+    "split": "development",
+    "world": "W01"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 0,
+        "scores": [
+          0.7104998956099273,
+          0.06995461305871988,
+          0.07932066462411487,
+          0.1402248267072381
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 0,
+        "scores": [
+          0.607637333129507,
+          0.11176888089015627,
+          0.12811603738618585,
+          0.1524777485941509
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 0,
+        "scores": [
+          0.5060345776451944,
+          0.11441629999752288,
+          0.1675283489823165,
+          0.2120207733749663
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 0,
+        "scores": [
+          0.7104998956099273,
+          0.06995461305871988,
+          0.07932066462411487,
+          0.1402248267072381
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.5,
+          0.0,
+          0.0,
+          0.5
+        ],
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-0f4759872a50": [
+            0.1939548479331376,
+            0.16302813595167537,
+            0.24022047929322515,
+            0.402796536821962
+          ],
+          "pub-231d4c283c81": [
+            0.20387907829110247,
+            0.21767661437950078,
+            0.26690127880135245,
+            0.31154302852804466
+          ],
+          "pub-2c5c2ee65958": [
+            0.8144102125855857,
+            0.03769517494164233,
+            0.08117880256491077,
+            0.06671580990786133
+          ],
+          "pub-f5ff50da6943": [
+            0.8118941717709522,
+            0.039265274717273035,
+            0.08181283526977766,
+            0.0670277182419972
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          0,
+          0
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      }
+    },
+    "id": "W01-C02",
+    "split": "development",
+    "world": "W01"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 0,
+        "scores": [
+          0.7509580542019141,
+          0.05733704410896955,
+          0.06741548892626434,
+          0.12428941276285167
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 0,
+        "scores": [
+          0.5987957619032731,
+          0.10429730405068274,
+          0.12698759140063168,
+          0.16991934264541234
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 0,
+        "scores": [
+          0.5021543071239192,
+          0.09595315224218878,
+          0.16561124416370876,
+          0.23628129647018364
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 0,
+        "scores": [
+          0.7509580542019141,
+          0.05733704410896955,
+          0.06741548892626434,
+          0.12428941276285167
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.5,
+          0.0,
+          0.0,
+          0.5
+        ],
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-0f4759872a50": [
+            0.1939548479331376,
+            0.16302813595167537,
+            0.24022047929322515,
+            0.402796536821962
+          ],
+          "pub-231d4c283c81": [
+            0.18835799620600108,
+            0.14382402335816438,
+            0.2592328595269215,
+            0.408585120908914
+          ],
+          "pub-2c5c2ee65958": [
+            0.8144102125855857,
+            0.03769517494164233,
+            0.08117880256491077,
+            0.06671580990786133
+          ],
+          "pub-f5ff50da6943": [
+            0.8118941717709522,
+            0.039265274717273035,
+            0.08181283526977766,
+            0.0670277182419972
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          0,
+          0
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      }
+    },
+    "id": "W01-C03",
+    "split": "development",
+    "world": "W01"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 0,
+        "scores": [
+          0.7404257809717703,
+          0.060319062733130126,
+          0.07222929556764107,
+          0.12702586072745817
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 0,
+        "scores": [
+          0.5985336391202107,
+          0.102200644369419,
+          0.12390498069820262,
+          0.1753607358121676
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 0,
+        "scores": [
+          0.5010926800557209,
+          0.09369609988117207,
+          0.15915763444420594,
+          0.24605358561890092
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 0,
+        "scores": [
+          0.7404257809717703,
+          0.060319062733130126,
+          0.07222929556764107,
+          0.12702586072745817
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.5,
+          0.0,
+          0.0,
+          0.5
+        ],
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-0f4759872a50": [
+            0.1939548479331376,
+            0.16302813595167537,
+            0.24022047929322515,
+            0.402796536821962
+          ],
+          "pub-231d4c283c81": [
+            0.18411148793320847,
+            0.13479581391409753,
+            0.23341842064891022,
+            0.4476742775037832
+          ],
+          "pub-2c5c2ee65958": [
+            0.8144102125855857,
+            0.03769517494164233,
+            0.08117880256491077,
+            0.06671580990786133
+          ],
+          "pub-f5ff50da6943": [
+            0.8118941717709522,
+            0.039265274717273035,
+            0.08181283526977766,
+            0.0670277182419972
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          0,
+          0
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      }
+    },
+    "id": "W01-C04",
+    "split": "development",
+    "world": "W01"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 0,
+        "scores": [
+          0.734965664404238,
+          0.07561576636923124,
+          0.08753826417953939,
+          0.10188030504699132
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 3,
+        "scores": [
+          0.39393826213640476,
+          0.13467309575530773,
+          0.1730359787799955,
+          0.2983526633282921
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 3,
+        "scores": [
+          0.34847679188651626,
+          0.13293134477603674,
+          0.19720587048678812,
+          0.3213859928506589
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 0,
+        "scores": [
+          0.734965664404238,
+          0.07561576636923124,
+          0.08753826417953939,
+          0.10188030504699132
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.25,
+          0.0,
+          0.0,
+          0.75
+        ],
+        "threshold": 0.6,
+        "votes": [
+          0,
+          3,
+          3,
+          3
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-0f4759872a50": [
+            0.1939548479331376,
+            0.16302813595167537,
+            0.24022047929322515,
+            0.402796536821962
+          ],
+          "pub-231d4c283c81": [
+            0.19393767709920412,
+            0.1653583693821241,
+            0.2329835673055252,
+            0.40772038621314666
+          ],
+          "pub-2c5c2ee65958": [
+            0.19412047074277097,
+            0.16407359905307453,
+            0.2338066000786245,
+            0.4079993301255298
+          ],
+          "pub-f5ff50da6943": [
+            0.8118941717709522,
+            0.039265274717273035,
+            0.08181283526977766,
+            0.0670277182419972
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          0
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          3,
+          3,
+          3
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          3,
+          3,
+          3
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          3,
+          3,
+          3
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    "id": "W01-C05",
+    "split": "development",
+    "world": "W01"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.21870696947505647,
+          0.1354410402822462,
+          0.2210163701916009,
+          0.4248356200510961
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 3,
+        "scores": [
+          0.2182000581318542,
+          0.14182499972653298,
+          0.203857010289397,
+          0.43611793185221576
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 3,
+        "scores": [
+          0.19559140348262904,
+          0.16229895687880977,
+          0.23550222865332734,
+          0.40660741098523395
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 3,
+        "scores": [
+          0.21870696947505647,
+          0.1354410402822462,
+          0.2210163701916009,
+          0.4248356200510961
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-0f4759872a50": [
+            0.1939548479331376,
+            0.16302813595167537,
+            0.24022047929322515,
+            0.402796536821962
+          ],
+          "pub-231d4c283c81": [
+            0.19393767709920412,
+            0.1653583693821241,
+            0.2329835673055252,
+            0.40772038621314666
+          ],
+          "pub-2c5c2ee65958": [
+            0.19412047074277097,
+            0.16407359905307453,
+            0.2338066000786245,
+            0.4079993301255298
+          ],
+          "pub-f5ff50da6943": [
+            0.20035261815540353,
+            0.1567357231283651,
+            0.23499826793593454,
+            0.4079133907802974
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    "id": "W01-C06",
+    "split": "development",
+    "world": "W01"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.5162983357170744,
+          0.18368460794642874,
+          0.1171530844290934,
+          0.18286397190740378
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 3,
+        "scores": [
+          0.3579608048981821,
+          0.2343338405571663,
+          0.1720495292297499,
+          0.23565582531490153
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 3,
+        "scores": [
+          0.3270110410882715,
+          0.2547300477530398,
+          0.16830204847512256,
+          0.24995686268356593
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 0,
+        "scores": [
+          0.5162983357170744,
+          0.18368460794642874,
+          0.1171530844290934,
+          0.18286397190740378
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.25,
+          0.25,
+          0.0,
+          0.5
+        ],
+        "threshold": 0.6,
+        "votes": [
+          0,
+          1,
+          3,
+          3
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-0f4759872a50": [
+            0.1939548479331376,
+            0.16302813595167537,
+            0.24022047929322515,
+            0.402796536821962
+          ],
+          "pub-231d4c283c81": [
+            0.19393767709920412,
+            0.1653583693821241,
+            0.2329835673055252,
+            0.40772038621314666
+          ],
+          "pub-2c5c2ee65958": [
+            0.10825746754979208,
+            0.6512684109610867,
+            0.11819131203196223,
+            0.12228280945715782
+          ],
+          "pub-f5ff50da6943": [
+            0.8118941717709522,
+            0.039265274717273035,
+            0.08181283526977766,
+            0.0670277182419972
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          1,
+          0
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          1,
+          3,
+          3
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          1,
+          3,
+          3
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          1,
+          3,
+          3
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          1,
+          3,
+          3
+        ]
+      }
+    },
+    "id": "W01-C07",
+    "split": "development",
+    "world": "W01"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 0,
+        "scores": [
+          0.6804710819538013,
+          0.10033601539636752,
+          0.08668115183040954,
+          0.13251175081942174
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 0,
+        "scores": [
+          0.5530902229595335,
+          0.18649993418905808,
+          0.1250701880183768,
+          0.13533965483303168
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 0,
+        "scores": [
+          0.4798186117785856,
+          0.22604744838170404,
+          0.131745104625888,
+          0.1623888352138223
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 0,
+        "scores": [
+          0.6804710819538013,
+          0.10033601539636752,
+          0.08668115183040954,
+          0.13251175081942174
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.5,
+          0.25,
+          0.0,
+          0.25
+        ],
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          1,
+          3
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-0f4759872a50": [
+            0.1939548479331376,
+            0.16302813595167537,
+            0.24022047929322515,
+            0.402796536821962
+          ],
+          "pub-231d4c283c81": [
+            0.09763957803309897,
+            0.6674889016695207,
+            0.12258384871055847,
+            0.11228767158682136
+          ],
+          "pub-f5ff50da6943": [
+            0.8138400105740529,
+            0.03683637795281004,
+            0.08208804524988422,
+            0.06723556622325293
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          1,
+          0
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          1,
+          3
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          1,
+          3
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          1,
+          3
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          1,
+          3
+        ]
+      }
+    },
+    "id": "W01-C08",
+    "split": "development",
+    "world": "W01"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.24219967412037924,
+          0.5008923567258698,
+          0.10127939540178203,
+          0.15562857375196795
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 3,
+        "scores": [
+          0.2954044231904298,
+          0.37488031116790616,
+          0.16074645223634723,
+          0.16896881340531691
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 3,
+        "scores": [
+          0.3083973572495585,
+          0.3763250285870313,
+          0.13969365717655122,
+          0.17558395698685872
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 1,
+        "scores": [
+          0.24219967412037924,
+          0.5008923567258698,
+          0.10127939540178203,
+          0.15562857375196795
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.25,
+          0.5,
+          0.0,
+          0.25
+        ],
+        "threshold": 0.6,
+        "votes": [
+          1,
+          1,
+          0,
+          3
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-0f4759872a50": [
+            0.1939548479331376,
+            0.16302813595167537,
+            0.24022047929322515,
+            0.402796536821962
+          ],
+          "pub-231d4c283c81": [
+            0.8148477031414219,
+            0.03864894370523976,
+            0.08294524309430344,
+            0.06355811005903543
+          ],
+          "pub-2c5c2ee65958": [
+            0.10825746754979208,
+            0.6512684109610867,
+            0.11819131203196223,
+            0.12228280945715782
+          ],
+          "pub-f5ff50da6943": [
+            0.11652941037388256,
+            0.6523546237301235,
+            0.11741759428671404,
+            0.11369837160927963
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          1,
+          1
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          1,
+          0,
+          3
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          1,
+          0,
+          3
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          1,
+          0,
+          3
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          1,
+          0,
+          3
+        ]
+      }
+    },
+    "id": "W01-C09",
+    "split": "development",
+    "world": "W01"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.12432387313536715,
+          0.5850403772519301,
+          0.13882858280042482,
+          0.15180716681227815
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 1,
+        "scores": [
+          0.16871246790831793,
+          0.402269370825806,
+          0.17493386344090767,
+          0.2540842978249685
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 1,
+        "scores": [
+          0.14442198815159707,
+          0.4237670168169687,
+          0.16968965634760008,
+          0.2621213386838337
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 1,
+        "scores": [
+          0.12432387313536715,
+          0.5850403772519301,
+          0.13882858280042482,
+          0.15180716681227815
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.0,
+          0.5,
+          0.0,
+          0.5
+        ],
+        "threshold": 0.6,
+        "votes": [
+          1,
+          3,
+          3,
+          1
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-50beeeadccb1": [
+            0.19010275298320634,
+            0.18770426692534756,
+            0.20611132602102888,
+            0.4160816540704163
+          ],
+          "pub-58ee46af7e7c": [
+            0.19228351750971678,
+            0.18529114086576146,
+            0.2057450371232501,
+            0.41668030450127136
+          ],
+          "pub-9e43d4bbb0c6": [
+            0.10384730587318747,
+            0.6403864770309811,
+            0.13786203970490482,
+            0.11790417739092597
+          ],
+          "pub-d44d00810c07": [
+            0.0914543762402777,
+            0.6816861824457848,
+            0.12904022254121647,
+            0.09781921877272125
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          1,
+          1
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          3,
+          3,
+          1
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          3,
+          3,
+          1
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          3,
+          3,
+          1
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          3,
+          3,
+          1
+        ]
+      }
+    },
+    "id": "W02-C01",
+    "split": "development",
+    "world": "W02"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.13789842200443958,
+          0.5638202118074659,
+          0.15954220575965655,
+          0.13873916042843887
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 1,
+        "scores": [
+          0.1699532175830598,
+          0.4146573337431507,
+          0.1823955789532324,
+          0.23299386972055708
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 1,
+        "scores": [
+          0.14361453637965504,
+          0.4295825503233768,
+          0.1803950872905091,
+          0.24640782600645894
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 1,
+        "scores": [
+          0.13789842200443958,
+          0.5638202118074659,
+          0.15954220575965655,
+          0.13873916042843887
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.0,
+          0.5,
+          0.0,
+          0.5
+        ],
+        "threshold": 0.6,
+        "votes": [
+          1,
+          3,
+          3,
+          1
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-50beeeadccb1": [
+            0.18687294589543824,
+            0.2109664009509798,
+            0.248933049792665,
+            0.35322760336091724
+          ],
+          "pub-58ee46af7e7c": [
+            0.19228351750971678,
+            0.18529114086576146,
+            0.2057450371232501,
+            0.41668030450127136
+          ],
+          "pub-9e43d4bbb0c6": [
+            0.10384730587318747,
+            0.6403864770309811,
+            0.13786203970490482,
+            0.11790417739092597
+          ],
+          "pub-d44d00810c07": [
+            0.0914543762402777,
+            0.6816861824457848,
+            0.12904022254121647,
+            0.09781921877272125
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          1,
+          1
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          3,
+          3,
+          1
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          3,
+          3,
+          1
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          3,
+          3,
+          1
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          3,
+          3,
+          1
+        ]
+      }
+    },
+    "id": "W02-C02",
+    "split": "development",
+    "world": "W02"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 1,
+        "scores": [
+          0.11690037684619742,
+          0.6424874782043362,
+          0.12164084009798493,
+          0.11897130485148143
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 1,
+        "scores": [
+          0.1653288364984781,
+          0.4013986208280941,
+          0.17817668555295016,
+          0.2550958571204777
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 1,
+        "scores": [
+          0.14200194592996718,
+          0.4199177661697183,
+          0.1726962342782449,
+          0.26538405362206957
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 1,
+        "scores": [
+          0.11690037684619742,
+          0.6424874782043362,
+          0.12164084009798493,
+          0.11897130485148143
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.0,
+          0.5,
+          0.0,
+          0.5
+        ],
+        "threshold": 0.6,
+        "votes": [
+          1,
+          3,
+          3,
+          1
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-50beeeadccb1": [
+            0.18042258409668677,
+            0.17230726433634588,
+            0.21813763774360825,
+            0.42913251382335976
+          ],
+          "pub-58ee46af7e7c": [
+            0.19228351750971678,
+            0.18529114086576146,
+            0.2057450371232501,
+            0.41668030450127136
+          ],
+          "pub-9e43d4bbb0c6": [
+            0.10384730587318747,
+            0.6403864770309811,
+            0.13786203970490482,
+            0.11790417739092597
+          ],
+          "pub-d44d00810c07": [
+            0.0914543762402777,
+            0.6816861824457848,
+            0.12904022254121647,
+            0.09781921877272125
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          1,
+          1
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          3,
+          3,
+          1
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          3,
+          3,
+          1
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          3,
+          3,
+          1
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          3,
+          3,
+          1
+        ]
+      }
+    },
+    "id": "W02-C03",
+    "split": "development",
+    "world": "W02"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 1,
+        "scores": [
+          0.12588446975912312,
+          0.6379370652536195,
+          0.11882154435579088,
+          0.11735692063146703
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 3,
+        "scores": [
+          0.16716685252519387,
+          0.39694127736207985,
+          0.17732417794383645,
+          0.25856769216888975
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 1,
+        "scores": [
+          0.1441831641996459,
+          0.41692735147967513,
+          0.16947269022050004,
+          0.2694167941001787
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 1,
+        "scores": [
+          0.12588446975912312,
+          0.6379370652536195,
+          0.11882154435579088,
+          0.11735692063146703
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.0,
+          0.5,
+          0.0,
+          0.5
+        ],
+        "threshold": 0.6,
+        "votes": [
+          1,
+          3,
+          3,
+          1
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-50beeeadccb1": [
+            0.1891474571754017,
+            0.1603456055761731,
+            0.20524346151262882,
+            0.4452634757357964
+          ],
+          "pub-58ee46af7e7c": [
+            0.19228351750971678,
+            0.18529114086576146,
+            0.2057450371232501,
+            0.41668030450127136
+          ],
+          "pub-9e43d4bbb0c6": [
+            0.10384730587318747,
+            0.6403864770309811,
+            0.13786203970490482,
+            0.11790417739092597
+          ],
+          "pub-d44d00810c07": [
+            0.0914543762402777,
+            0.6816861824457848,
+            0.12904022254121647,
+            0.09781921877272125
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          1,
+          1
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          3,
+          3,
+          1
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          3,
+          3,
+          1
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          3,
+          3,
+          1
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          3,
+          3,
+          1
+        ]
+      }
+    },
+    "id": "W02-C04",
+    "split": "development",
+    "world": "W02"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.16417172752984757,
+          0.3047900521426368,
+          0.16475863471415067,
+          0.3662795856133654
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 3,
+        "scores": [
+          0.20370669738449798,
+          0.24837213286471957,
+          0.19026027331381712,
+          0.3576608964369654
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 3,
+        "scores": [
+          0.16910082773914648,
+          0.3001733948775264,
+          0.1901704437575695,
+          0.3405553336257569
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 3,
+        "scores": [
+          0.16417172752984757,
+          0.3047900521426368,
+          0.16475863471415067,
+          0.3662795856133654
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.0,
+          0.25,
+          0.0,
+          0.75
+        ],
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          1
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-50beeeadccb1": [
+            0.19010275298320634,
+            0.18770426692534756,
+            0.20611132602102888,
+            0.4160816540704163
+          ],
+          "pub-58ee46af7e7c": [
+            0.19228351750971678,
+            0.18529114086576146,
+            0.2057450371232501,
+            0.41668030450127136
+          ],
+          "pub-9e43d4bbb0c6": [
+            0.10384730587318747,
+            0.6403864770309811,
+            0.13786203970490482,
+            0.11790417739092597
+          ],
+          "pub-d44d00810c07": [
+            0.19016973459047531,
+            0.18731169468801562,
+            0.21096337218109423,
+            0.411555198540414
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          1,
+          3
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          1
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          1
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          1
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          1
+        ]
+      }
+    },
+    "id": "W02-C05",
+    "split": "development",
+    "world": "W02"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.2143576910049271,
+          0.14616044294579578,
+          0.19212251830963034,
+          0.4473593477396469
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 3,
+        "scores": [
+          0.21981880382710872,
+          0.14490596080393114,
+          0.1846104058708918,
+          0.45066482949806835
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 3,
+        "scores": [
+          0.19014965488971183,
+          0.18685238573191476,
+          0.20805869569818763,
+          0.41493926368018513
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 3,
+        "scores": [
+          0.2143576910049271,
+          0.14616044294579578,
+          0.19212251830963034,
+          0.4473593477396469
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-50beeeadccb1": [
+            0.19010275298320634,
+            0.18770426692534756,
+            0.20611132602102888,
+            0.4160816540704163
+          ],
+          "pub-58ee46af7e7c": [
+            0.19228351750971678,
+            0.18529114086576146,
+            0.2057450371232501,
+            0.41668030450127136
+          ],
+          "pub-9e43d4bbb0c6": [
+            0.1880426144754489,
+            0.18710244044853444,
+            0.2094150474673773,
+            0.41543989760863886
+          ],
+          "pub-d44d00810c07": [
+            0.19016973459047531,
+            0.18731169468801562,
+            0.21096337218109423,
+            0.411555198540414
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    "id": "W02-C06",
+    "split": "development",
+    "world": "W02"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.11705538650609533,
+          0.16196307867572104,
+          0.415133279420058,
+          0.30584825539812494
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 3,
+        "scores": [
+          0.15601438733619633,
+          0.2130302121808408,
+          0.3421369761119621,
+          0.28881842437100075
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 3,
+        "scores": [
+          0.1317161898605543,
+          0.2702294175548129,
+          0.3333317440630785,
+          0.2647226485215539
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 2,
+        "scores": [
+          0.11705538650609533,
+          0.16196307867572104,
+          0.415133279420058,
+          0.30584825539812494
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.0,
+          0.25,
+          0.25,
+          0.5
+        ],
+        "threshold": 0.6,
+        "votes": [
+          2,
+          3,
+          3,
+          1
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-50beeeadccb1": [
+            0.19010275298320634,
+            0.18770426692534756,
+            0.20611132602102888,
+            0.4160816540704163
+          ],
+          "pub-58ee46af7e7c": [
+            0.19228351750971678,
+            0.18529114086576146,
+            0.2057450371232501,
+            0.41668030450127136
+          ],
+          "pub-9e43d4bbb0c6": [
+            0.10384730587318747,
+            0.6403864770309811,
+            0.13786203970490482,
+            0.11790417739092597
+          ],
+          "pub-d44d00810c07": [
+            0.04063118307610662,
+            0.06753578539716142,
+            0.7836085734031302,
+            0.10822445812360199
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          1,
+          2
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          2,
+          3,
+          3,
+          1
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          2,
+          3,
+          3,
+          1
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          2,
+          3,
+          3,
+          1
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          2,
+          3,
+          3,
+          1
+        ]
+      }
+    },
+    "id": "W02-C07",
+    "split": "development",
+    "world": "W02"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.13444810298625304,
+          0.4448096901279453,
+          0.23239247210348962,
+          0.18834973478231215
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 3,
+        "scores": [
+          0.1313214950235902,
+          0.3433638866064925,
+          0.3153851765303227,
+          0.2099294418395946
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 3,
+        "scores": [
+          0.10783354147473043,
+          0.3931362286369862,
+          0.3105145899884925,
+          0.18851563989979045
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 1,
+        "scores": [
+          0.13444810298625304,
+          0.4448096901279453,
+          0.23239247210348962,
+          0.18834973478231215
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.0,
+          0.5,
+          0.25,
+          0.25
+        ],
+        "threshold": 0.6,
+        "votes": [
+          1,
+          2,
+          3,
+          1
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-50beeeadccb1": [
+            0.04295637062109244,
+            0.07231694823329848,
+            0.7657191356680907,
+            0.11900754547751793
+          ],
+          "pub-58ee46af7e7c": [
+            0.19228351750971678,
+            0.18529114086576146,
+            0.2057450371232501,
+            0.41668030450127136
+          ],
+          "pub-9e43d4bbb0c6": [
+            0.09804713888405622,
+            0.6574684127244426,
+            0.1352970935813146,
+            0.10918735481018624
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          2,
+          3,
+          1
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          2,
+          3,
+          1
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          2,
+          3,
+          1
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          2,
+          3,
+          1
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          2,
+          3,
+          1
+        ]
+      }
+    },
+    "id": "W02-C08",
+    "split": "development",
+    "world": "W02"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.07396851922413684,
+          0.1683846230224083,
+          0.5266380026044777,
+          0.23100885514897765
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 2,
+        "scores": [
+          0.10555978547193516,
+          0.16427739970933117,
+          0.526241557847917,
+          0.2039212569708167
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 2,
+        "scores": [
+          0.09415750957576743,
+          0.24559164499654623,
+          0.47337215781988906,
+          0.1868786876077973
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 2,
+        "scores": [
+          0.07396851922413684,
+          0.1683846230224083,
+          0.5266380026044777,
+          0.23100885514897765
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.0,
+          0.25,
+          0.5,
+          0.25
+        ],
+        "threshold": 0.6,
+        "votes": [
+          2,
+          1,
+          3,
+          2
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-50beeeadccb1": [
+            0.10170108131296808,
+            0.6610987880813264,
+            0.1303869542074071,
+            0.10681317639829838
+          ],
+          "pub-58ee46af7e7c": [
+            0.19228351750971678,
+            0.18529114086576146,
+            0.2057450371232501,
+            0.41668030450127136
+          ],
+          "pub-9e43d4bbb0c6": [
+            0.04201425640427822,
+            0.0684408656419357,
+            0.773748066545769,
+            0.11579681140801752
+          ],
+          "pub-d44d00810c07": [
+            0.04063118307610662,
+            0.06753578539716142,
+            0.7836085734031302,
+            0.10822445812360199
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          3,
+          2,
+          2
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          2,
+          1,
+          3,
+          2
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          2,
+          1,
+          3,
+          2
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          2,
+          1,
+          3,
+          2
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          2,
+          1,
+          3,
+          2
+        ]
+      }
+    },
+    "id": "W02-C09",
+    "split": "development",
+    "world": "W02"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 2,
+        "scores": [
+          0.051422179807910966,
+          0.07431947112300194,
+          0.7432077461368427,
+          0.13105060293224344
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 2,
+        "scores": [
+          0.10292712774705583,
+          0.09650402191238058,
+          0.5750789894543962,
+          0.2254898608861676
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 2,
+        "scores": [
+          0.11025236786518873,
+          0.11192372543680172,
+          0.5326140308420589,
+          0.2452098758559507
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 2,
+        "scores": [
+          0.051422179807910966,
+          0.07431947112300194,
+          0.7432077461368427,
+          0.13105060293224344
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.0,
+          0.0,
+          0.5,
+          0.5
+        ],
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-378aa7c01103": [
+            0.20041470335433806,
+            0.16845646245517848,
+            0.2107820881222276,
+            0.4203467460682559
+          ],
+          "pub-add97b3386c1": [
+            0.19081809181930773,
+            0.17557103323813536,
+            0.21466444424906814,
+            0.4189464306934889
+          ],
+          "pub-b5e50da53ea8": [
+            0.02778287970506904,
+            0.06132872369080093,
+            0.8413503133448352,
+            0.06953808325929489
+          ],
+          "pub-dad8833a890d": [
+            0.021993796582040086,
+            0.042338682363092094,
+            0.8636592776521048,
+            0.07200824340276307
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      }
+    },
+    "id": "W03-C01",
+    "split": "development",
+    "world": "W03"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 2,
+        "scores": [
+          0.03537929173956102,
+          0.07155565388687211,
+          0.8253383927369851,
+          0.06772666163658093
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 2,
+        "scores": [
+          0.10319397918296758,
+          0.10112771974880082,
+          0.5961421880520333,
+          0.19953611301619825
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 2,
+        "scores": [
+          0.11096461504946119,
+          0.1247357940767844,
+          0.5432286285006218,
+          0.22107096237313278
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 2,
+        "scores": [
+          0.03537929173956102,
+          0.07155565388687211,
+          0.8253383927369851,
+          0.06772666163658093
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.0,
+          0.0,
+          0.5,
+          0.5
+        ],
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-378aa7c01103": [
+            0.2032636920914279,
+            0.21970473701510917,
+            0.25324047875647887,
+            0.3237910921369843
+          ],
+          "pub-add97b3386c1": [
+            0.19081809181930773,
+            0.17557103323813536,
+            0.21466444424906814,
+            0.4189464306934889
+          ],
+          "pub-b5e50da53ea8": [
+            0.02778287970506904,
+            0.06132872369080093,
+            0.8413503133448352,
+            0.06953808325929489
+          ],
+          "pub-dad8833a890d": [
+            0.021993796582040086,
+            0.042338682363092094,
+            0.8636592776521048,
+            0.07200824340276307
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      }
+    },
+    "id": "W03-C02",
+    "split": "development",
+    "world": "W03"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 2,
+        "scores": [
+          0.03448022641852339,
+          0.06659613611830169,
+          0.7917871281988009,
+          0.10713650926437371
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 2,
+        "scores": [
+          0.10482725909447162,
+          0.09604833342126244,
+          0.574825836937549,
+          0.22429857054671695
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 2,
+        "scores": [
+          0.11260793194874939,
+          0.11031396218809944,
+          0.5318931753849885,
+          0.24518493047816264
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 2,
+        "scores": [
+          0.03448022641852339,
+          0.06659613611830169,
+          0.7917871281988009,
+          0.10713650926437371
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.0,
+          0.0,
+          0.5,
+          0.5
+        ],
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-378aa7c01103": [
+            0.20983695968858074,
+            0.16201740946036938,
+            0.20789866629394566,
+            0.4202469645571037
+          ],
+          "pub-add97b3386c1": [
+            0.19081809181930773,
+            0.17557103323813536,
+            0.21466444424906814,
+            0.4189464306934889
+          ],
+          "pub-b5e50da53ea8": [
+            0.02778287970506904,
+            0.06132872369080093,
+            0.8413503133448352,
+            0.06953808325929489
+          ],
+          "pub-dad8833a890d": [
+            0.021993796582040086,
+            0.042338682363092094,
+            0.8636592776521048,
+            0.07200824340276307
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      }
+    },
+    "id": "W03-C03",
+    "split": "development",
+    "world": "W03"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 2,
+        "scores": [
+          0.04707621848401669,
+          0.08024509725476359,
+          0.7324339894569261,
+          0.14024469480429355
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 2,
+        "scores": [
+          0.1041066310784052,
+          0.09498437239890935,
+          0.5705374694637627,
+          0.23037152705892278
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 2,
+        "scores": [
+          0.11196602980114424,
+          0.10619540173770006,
+          0.5282057126103175,
+          0.25363285585083856
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 2,
+        "scores": [
+          0.04707621848401669,
+          0.08024509725476359,
+          0.7324339894569261,
+          0.14024469480429355
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.0,
+          0.0,
+          0.5,
+          0.5
+        ],
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-378aa7c01103": [
+            0.2072693510981601,
+            0.14554316765877184,
+            0.19314881519526145,
+            0.45403866604780735
+          ],
+          "pub-add97b3386c1": [
+            0.19081809181930773,
+            0.17557103323813536,
+            0.21466444424906814,
+            0.4189464306934889
+          ],
+          "pub-b5e50da53ea8": [
+            0.02778287970506904,
+            0.06132872369080093,
+            0.8413503133448352,
+            0.06953808325929489
+          ],
+          "pub-dad8833a890d": [
+            0.021993796582040086,
+            0.042338682363092094,
+            0.8636592776521048,
+            0.07200824340276307
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          2
+        ]
+      }
+    },
+    "id": "W03-C04",
+    "split": "development",
+    "world": "W03"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.11987008040413911,
+          0.11506793398877987,
+          0.5103752026787914,
+          0.2546867829282891
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 3,
+        "scores": [
+          0.16263978267971754,
+          0.13064450282788684,
+          0.3586883973291888,
+          0.348027317163207
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 3,
+        "scores": [
+          0.15166812658012005,
+          0.1390720798476742,
+          0.37591922334907085,
+          0.3333405702231351
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 2,
+        "scores": [
+          0.11987008040413911,
+          0.11506793398877987,
+          0.5103752026787914,
+          0.2546867829282891
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.0,
+          0.0,
+          0.25,
+          0.75
+        ],
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          3
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-378aa7c01103": [
+            0.20041470335433806,
+            0.16845646245517848,
+            0.2107820881222276,
+            0.4203467460682559
+          ],
+          "pub-add97b3386c1": [
+            0.19081809181930773,
+            0.17557103323813536,
+            0.21466444424906814,
+            0.4189464306934889
+          ],
+          "pub-b5e50da53ea8": [
+            0.19344591456479435,
+            0.1699221413342909,
+            0.2145710833728829,
+            0.4220608607280325
+          ],
+          "pub-dad8833a890d": [
+            0.021993796582040086,
+            0.042338682363092094,
+            0.8636592776521048,
+            0.07200824340276307
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          2
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          3
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          3
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          3
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          3
+        ]
+      }
+    },
+    "id": "W03-C05",
+    "split": "development",
+    "world": "W03"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.21052338014563882,
+          0.13686516143130315,
+          0.20998715586174757,
+          0.44262430256131
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 3,
+        "scores": [
+          0.2202622211903545,
+          0.14810857721118076,
+          0.18295287446903868,
+          0.44867632712942607
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 3,
+        "scores": [
+          0.19475772062224558,
+          0.17059315986337148,
+          0.21447840108757352,
+          0.4201707184268097
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 3,
+        "scores": [
+          0.21052338014563882,
+          0.13686516143130315,
+          0.20998715586174757,
+          0.44262430256131
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-378aa7c01103": [
+            0.20041470335433806,
+            0.16845646245517848,
+            0.2107820881222276,
+            0.4203467460682559
+          ],
+          "pub-add97b3386c1": [
+            0.19081809181930773,
+            0.17557103323813536,
+            0.21466444424906814,
+            0.4189464306934889
+          ],
+          "pub-b5e50da53ea8": [
+            0.19344591456479435,
+            0.1699221413342909,
+            0.2145710833728829,
+            0.4220608607280325
+          ],
+          "pub-dad8833a890d": [
+            0.19435217275054217,
+            0.16842300242588124,
+            0.21789598860611542,
+            0.41932883621746153
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    "id": "W03-C06",
+    "split": "development",
+    "world": "W03"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.21861663237833814,
+          0.11948840362012833,
+          0.38173728795831946,
+          0.28015767604321345
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 3,
+        "scores": [
+          0.305780445466384,
+          0.13231799866281982,
+          0.3134983222538699,
+          0.2484032336169262
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 3,
+        "scores": [
+          0.31471078670273955,
+          0.10951579790154607,
+          0.3331854344790895,
+          0.24258798091662487
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 2,
+        "scores": [
+          0.21861663237833814,
+          0.11948840362012833,
+          0.38173728795831946,
+          0.28015767604321345
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.25,
+          0.0,
+          0.25,
+          0.5
+        ],
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          0
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-378aa7c01103": [
+            0.20041470335433806,
+            0.16845646245517848,
+            0.2107820881222276,
+            0.4203467460682559
+          ],
+          "pub-add97b3386c1": [
+            0.19081809181930773,
+            0.17557103323813536,
+            0.21466444424906814,
+            0.4189464306934889
+          ],
+          "pub-b5e50da53ea8": [
+            0.8456165550552723,
+            0.05169701354977836,
+            0.04363592789295732,
+            0.059050503501991564
+          ],
+          "pub-dad8833a890d": [
+            0.021993796582040086,
+            0.042338682363092094,
+            0.8636592776521048,
+            0.07200824340276307
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          0,
+          2
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          0
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          0
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          0
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          2,
+          0
+        ]
+      }
+    },
+    "id": "W03-C07",
+    "split": "development",
+    "world": "W03"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.36461647243946915,
+          0.13488672496099258,
+          0.264525693589866,
+          0.2359711090096731
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 2,
+        "scores": [
+          0.19352190803015185,
+          0.10180249051002337,
+          0.528101884020346,
+          0.17657371743947886
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 2,
+        "scores": [
+          0.2686090855765624,
+          0.08105247366352128,
+          0.49244759010180467,
+          0.1578908506581117
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 0,
+        "scores": [
+          0.36461647243946915,
+          0.13488672496099258,
+          0.264525693589866,
+          0.2359711090096731
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.25,
+          0.0,
+          0.5,
+          0.25
+        ],
+        "threshold": 0.6,
+        "votes": [
+          0,
+          3,
+          2,
+          2
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-378aa7c01103": [
+            0.8373116640742514,
+            0.05566635928241362,
+            0.04689064370975206,
+            0.060131332933582464
+          ],
+          "pub-add97b3386c1": [
+            0.19081809181930773,
+            0.17557103323813536,
+            0.21466444424906814,
+            0.4189464306934889
+          ],
+          "pub-dad8833a890d": [
+            0.023153293206345207,
+            0.04648625106676807,
+            0.8541176362241992,
+            0.07624281950268771
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          3,
+          2
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          3,
+          2,
+          2
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          3,
+          2,
+          2
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          3,
+          2,
+          2
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 2,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          3,
+          2,
+          2
+        ]
+      }
+    },
+    "id": "W03-C08",
+    "split": "development",
+    "world": "W03"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.26801180713129025,
+          0.13210360674075433,
+          0.40144388559805444,
+          0.19844070052990026
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 0,
+        "scores": [
+          0.49758650825949763,
+          0.11757270192560804,
+          0.2299104670998147,
+          0.15493032271507956
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 0,
+        "scores": [
+          0.4766160015093001,
+          0.08178096173014651,
+          0.2879548806255861,
+          0.15364815613496702
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 2,
+        "scores": [
+          0.26801180713129025,
+          0.13210360674075433,
+          0.40144388559805444,
+          0.19844070052990026
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.5,
+          0.0,
+          0.25,
+          0.25
+        ],
+        "threshold": 0.6,
+        "votes": [
+          2,
+          3,
+          0,
+          0
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-378aa7c01103": [
+            0.025187922997558235,
+            0.04910951939690638,
+            0.8497661390762198,
+            0.07593641852931522
+          ],
+          "pub-add97b3386c1": [
+            0.19081809181930773,
+            0.17557103323813536,
+            0.21466444424906814,
+            0.4189464306934889
+          ],
+          "pub-b5e50da53ea8": [
+            0.8456165550552723,
+            0.05169701354977836,
+            0.04363592789295732,
+            0.059050503501991564
+          ],
+          "pub-dad8833a890d": [
+            0.8448414361650622,
+            0.05074628073576594,
+            0.04375301128409915,
+            0.06065927181507234
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          2,
+          3,
+          0,
+          0
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          2,
+          3,
+          0,
+          0
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          2,
+          3,
+          0,
+          0
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          2,
+          3,
+          0,
+          0
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          2,
+          3,
+          0,
+          0
+        ]
+      }
+    },
+    "id": "W03-C09",
+    "split": "development",
+    "world": "W03"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.5838503646450779,
+          0.08554396551073008,
+          0.09023504667142423,
+          0.24037062317276747
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 0,
+        "scores": [
+          0.47196436032468414,
+          0.13622871763207017,
+          0.12652651936153742,
+          0.26528040268170827
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 0,
+        "scores": [
+          0.42074291157529964,
+          0.14266217562401295,
+          0.15630316875449238,
+          0.2802917440461953
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 0,
+        "scores": [
+          0.5838503646450779,
+          0.08554396551073008,
+          0.09023504667142423,
+          0.24037062317276747
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.5,
+          0.0,
+          0.0,
+          0.5
+        ],
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          3
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-58694ab62919": [
+            0.6573692352160657,
+            0.09276856637883947,
+            0.11552649223323189,
+            0.1343357061718633
+          ],
+          "pub-5f0a9ffc3458": [
+            0.6790650298369942,
+            0.08881508296403344,
+            0.10755136811329506,
+            0.12456851908567701
+          ],
+          "pub-944039317d9a": [
+            0.1725845627385441,
+            0.19212848047991382,
+            0.19392559141540477,
+            0.44136136536613757
+          ],
+          "pub-b412ffae82f6": [
+            0.17395281850959451,
+            0.19693657267326514,
+            0.20820922325603777,
+            0.4209013855611031
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          3
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          3
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          3
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          3
+        ]
+      }
+    },
+    "id": "W04-C01",
+    "split": "development",
+    "world": "W04"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.570426083817242,
+          0.10277949281630154,
+          0.10438073463210101,
+          0.22241368873435402
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 0,
+        "scores": [
+          0.4870170189885277,
+          0.14129681864005805,
+          0.1317639535738479,
+          0.23992220879756648
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 0,
+        "scores": [
+          0.4231892587851189,
+          0.15093611319397132,
+          0.16857547258910208,
+          0.25729915543180776
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 0,
+        "scores": [
+          0.570426083817242,
+          0.10277949281630154,
+          0.10438073463210101,
+          0.22241368873435402
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.5,
+          0.0,
+          0.0,
+          0.5
+        ],
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          3
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-58694ab62919": [
+            0.6573692352160657,
+            0.09276856637883947,
+            0.11552649223323189,
+            0.1343357061718633
+          ],
+          "pub-5f0a9ffc3458": [
+            0.6790650298369942,
+            0.08881508296403344,
+            0.10755136811329506,
+            0.12456851908567701
+          ],
+          "pub-944039317d9a": [
+            0.18236995157782113,
+            0.2252242307597473,
+            0.24301480675384357,
+            0.34939101090858754
+          ],
+          "pub-b412ffae82f6": [
+            0.17395281850959451,
+            0.19693657267326514,
+            0.20820922325603777,
+            0.4209013855611031
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          3
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          3
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          3
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          3
+        ]
+      }
+    },
+    "id": "W04-C02",
+    "split": "development",
+    "world": "W04"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.561673297572153,
+          0.08618540217064184,
+          0.09028676524434952,
+          0.26185453501285566
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 0,
+        "scores": [
+          0.47532261649530794,
+          0.13267939952065236,
+          0.12700322282401466,
+          0.26499476116002496
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 0,
+        "scores": [
+          0.4218592097604337,
+          0.13687538486502865,
+          0.1575978024971307,
+          0.2836676028774072
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 0,
+        "scores": [
+          0.561673297572153,
+          0.08618540217064184,
+          0.09028676524434952,
+          0.26185453501285566
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.5,
+          0.0,
+          0.0,
+          0.5
+        ],
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          3
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-58694ab62919": [
+            0.6573692352160657,
+            0.09276856637883947,
+            0.11552649223323189,
+            0.1343357061718633
+          ],
+          "pub-5f0a9ffc3458": [
+            0.6790650298369942,
+            0.08881508296403344,
+            0.10755136811329506,
+            0.12456851908567701
+          ],
+          "pub-944039317d9a": [
+            0.1770497554790801,
+            0.1689813174439765,
+            0.1991041263859581,
+            0.45486480069098556
+          ],
+          "pub-b412ffae82f6": [
+            0.17395281850959451,
+            0.19693657267326514,
+            0.20820922325603777,
+            0.4209013855611031
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          3
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          3
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          3
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          3
+        ]
+      }
+    },
+    "id": "W04-C03",
+    "split": "development",
+    "world": "W04"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.5702253724384072,
+          0.08008025300080512,
+          0.0870667539231578,
+          0.26262762063762934
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 0,
+        "scores": [
+          0.4707049800795991,
+          0.13118198832251352,
+          0.12696325076224468,
+          0.2711497808356427
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 0,
+        "scores": [
+          0.42143686168326033,
+          0.13242704869495747,
+          0.15447793600588627,
+          0.291658153615896
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 0,
+        "scores": [
+          0.5702253724384072,
+          0.08008025300080512,
+          0.0870667539231578,
+          0.26262762063762934
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.5,
+          0.0,
+          0.0,
+          0.5
+        ],
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          3
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-58694ab62919": [
+            0.6573692352160657,
+            0.09276856637883947,
+            0.11552649223323189,
+            0.1343357061718633
+          ],
+          "pub-5f0a9ffc3458": [
+            0.6790650298369942,
+            0.08881508296403344,
+            0.10755136811329506,
+            0.12456851908567701
+          ],
+          "pub-944039317d9a": [
+            0.17536036317038675,
+            0.1511879727636918,
+            0.18662466042098041,
+            0.48682700364494036
+          ],
+          "pub-b412ffae82f6": [
+            0.17395281850959451,
+            0.19693657267326514,
+            0.20820922325603777,
+            0.4209013855611031
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          0,
+          3,
+          3
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          3
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          3
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          3
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          3
+        ]
+      }
+    },
+    "id": "W04-C04",
+    "split": "development",
+    "world": "W04"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.4687648198604911,
+          0.10902345679066092,
+          0.13814244677374676,
+          0.28406927657510084
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 3,
+        "scores": [
+          0.3192349974179904,
+          0.1497899022458551,
+          0.15510404951231385,
+          0.37587105082384076
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 3,
+        "scores": [
+          0.29444910924448486,
+          0.16859014865861133,
+          0.17868480666255995,
+          0.35827593543434433
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 0,
+        "scores": [
+          0.4687648198604911,
+          0.10902345679066092,
+          0.13814244677374676,
+          0.28406927657510084
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.25,
+          0.0,
+          0.0,
+          0.75
+        ],
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          3,
+          3
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-58694ab62919": [
+            0.6573692352160657,
+            0.09276856637883947,
+            0.11552649223323189,
+            0.1343357061718633
+          ],
+          "pub-5f0a9ffc3458": [
+            0.173889820513735,
+            0.1925269751024269,
+            0.19707791974556535,
+            0.4365052846382733
+          ],
+          "pub-944039317d9a": [
+            0.1725845627385441,
+            0.19212848047991382,
+            0.19392559141540477,
+            0.44136136536613757
+          ],
+          "pub-b412ffae82f6": [
+            0.17395281850959451,
+            0.19693657267326514,
+            0.20820922325603777,
+            0.4209013855611031
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          3,
+          3,
+          3
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          3,
+          3
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          3,
+          3
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          3,
+          3
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          3,
+          3
+        ]
+      }
+    },
+    "id": "W04-C05",
+    "split": "development",
+    "world": "W04"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.20448269305096947,
+          0.1384397734132669,
+          0.18792041941741275,
+          0.46915711411835054
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 3,
+        "scores": [
+          0.19890599014746024,
+          0.1466152036712365,
+          0.17101529632894122,
+          0.4834635098523619
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 3,
+        "scores": [
+          0.17316587479344248,
+          0.19238826028946207,
+          0.1996146749411149,
+          0.4348311899759808
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 3,
+        "scores": [
+          0.20448269305096947,
+          0.1384397734132669,
+          0.18792041941741275,
+          0.46915711411835054
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-58694ab62919": [
+            0.17223629741189622,
+            0.1879610129022424,
+            0.19924596534745168,
+            0.4405567243384092
+          ],
+          "pub-5f0a9ffc3458": [
+            0.173889820513735,
+            0.1925269751024269,
+            0.19707791974556535,
+            0.4365052846382733
+          ],
+          "pub-944039317d9a": [
+            0.1725845627385441,
+            0.19212848047991382,
+            0.19392559141540477,
+            0.44136136536613757
+          ],
+          "pub-b412ffae82f6": [
+            0.17395281850959451,
+            0.19693657267326514,
+            0.20820922325603777,
+            0.4209013855611031
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    "id": "W04-C06",
+    "split": "development",
+    "world": "W04"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.4083115520049971,
+          0.17785643528096567,
+          0.1245166409053732,
+          0.2893153718086639
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 3,
+        "scores": [
+          0.2882639954351197,
+          0.3021737459933831,
+          0.1507621244136203,
+          0.2588001341578769
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 3,
+        "scores": [
+          0.2663293048312641,
+          0.32457350674011903,
+          0.14796960659240008,
+          0.26112758183621715
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 0,
+        "scores": [
+          0.4083115520049971,
+          0.17785643528096567,
+          0.1245166409053732,
+          0.2893153718086639
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.25,
+          0.25,
+          0.0,
+          0.5
+        ],
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          1,
+          3
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-58694ab62919": [
+            0.6573692352160657,
+            0.09276856637883947,
+            0.11552649223323189,
+            0.1343357061718633
+          ],
+          "pub-5f0a9ffc3458": [
+            0.06141060286085212,
+            0.8164604074284576,
+            0.07421711946492587,
+            0.04791187024576466
+          ],
+          "pub-944039317d9a": [
+            0.1725845627385441,
+            0.19212848047991382,
+            0.19392559141540477,
+            0.44136136536613757
+          ],
+          "pub-b412ffae82f6": [
+            0.17395281850959451,
+            0.19693657267326514,
+            0.20820922325603777,
+            0.4209013855611031
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          1,
+          3,
+          3
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          1,
+          3
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          1,
+          3
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          1,
+          3
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          1,
+          3
+        ]
+      }
+    },
+    "id": "W04-C07",
+    "split": "development",
+    "world": "W04"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.5610731013055245,
+          0.11765483187388545,
+          0.08256938688271408,
+          0.23870267993787567
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 0,
+        "scores": [
+          0.416924351838833,
+          0.2702313653451443,
+          0.1242909972849591,
+          0.18855328553106368
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 3,
+        "scores": [
+          0.3869993944186133,
+          0.2950980935970648,
+          0.13107166114665367,
+          0.18683085083766796
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 0,
+        "scores": [
+          0.5610731013055245,
+          0.11765483187388545,
+          0.08256938688271408,
+          0.23870267993787567
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.5,
+          0.25,
+          0.0,
+          0.25
+        ],
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          1
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-58694ab62919": [
+            0.6576218451617895,
+            0.09095839068303312,
+            0.11908654649605757,
+            0.13233321765911965
+          ],
+          "pub-944039317d9a": [
+            0.05880106884127964,
+            0.8015390203489278,
+            0.07790432833846174,
+            0.061755582471329354
+          ],
+          "pub-b412ffae82f6": [
+            0.17395281850959451,
+            0.19693657267326514,
+            0.20820922325603777,
+            0.4209013855611031
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          0,
+          1,
+          3
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          1
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          1
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          1
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 0,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "id": "W04-C08",
+    "split": "development",
+    "world": "W04"
+  },
+  {
+    "decisions": {
+      "context_threshold": {
+        "margin": 0.2,
+        "method": "context_threshold",
+        "prediction": 3,
+        "scores": [
+          0.18345910920518146,
+          0.560639268244283,
+          0.0848553491191925,
+          0.17104627343134274
+        ],
+        "threshold": 0.6
+      },
+      "mean_log_probability": {
+        "margin": 0.1,
+        "method": "mean_log_probability",
+        "prediction": 1,
+        "scores": [
+          0.21859323812391185,
+          0.5084035122833612,
+          0.12305533336671597,
+          0.14994791622601092
+        ],
+        "threshold": 0.4
+      },
+      "mean_probability": {
+        "margin": 0.1,
+        "method": "mean_probability",
+        "prediction": 1,
+        "scores": [
+          0.23370014713115841,
+          0.4811120448249096,
+          0.1205276304222804,
+          0.16466017762165197
+        ],
+        "threshold": 0.4
+      },
+      "native_context": {
+        "margin": 0.0,
+        "method": "native_context",
+        "prediction": 1,
+        "scores": [
+          0.18345910920518146,
+          0.560639268244283,
+          0.0848553491191925,
+          0.17104627343134274
+        ],
+        "threshold": 0.0
+      },
+      "plurality": {
+        "margin": 0.2,
+        "method": "plurality",
+        "prediction": 3,
+        "scores": [
+          0.25,
+          0.5,
+          0.0,
+          0.25
+        ],
+        "threshold": 0.6,
+        "votes": [
+          3,
+          1,
+          1,
+          0
+        ]
+      },
+      "publisher_coalition": {
+        "groups": {
+          "pub-58694ab62919": [
+            0.05431461166743792,
+            0.8141138229761793,
+            0.08154134813010833,
+            0.05003021722627526
+          ],
+          "pub-5f0a9ffc3458": [
+            0.06141060286085212,
+            0.8164604074284576,
+            0.07421711946492587,
+            0.04791187024576466
+          ],
+          "pub-944039317d9a": [
+            0.6451225554867491,
+            0.09693737622173629,
+            0.11814283083804963,
+            0.13979723745346487
+          ],
+          "pub-b412ffae82f6": [
+            0.17395281850959451,
+            0.19693657267326514,
+            0.20820922325603777,
+            0.4209013855611031
+          ]
+        },
+        "margin": 0.2,
+        "method": "publisher_coalition",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          1,
+          1,
+          0,
+          3
+        ]
+      },
+      "single_source": {
+        "margin": 0.2,
+        "method": "single_source",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          1,
+          1,
+          0
+        ]
+      },
+      "strict_majority": {
+        "margin": 0.2,
+        "method": "strict_majority",
+        "prediction": 3,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          1,
+          1,
+          0
+        ]
+      },
+      "url_coalition": {
+        "margin": 0.2,
+        "method": "url_coalition",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          1,
+          1,
+          0
+        ]
+      },
+      "url_coalition_matched": {
+        "margin": 0.2,
+        "method": "url_coalition_matched",
+        "prediction": 1,
+        "threshold": 0.6,
+        "votes": [
+          3,
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    "id": "W04-C09",
+    "split": "development",
+    "world": "W04"
+  }
+]
