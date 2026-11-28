@@ -1,0 +1,30 @@
+[
+  {
+    "family": "Barlow Condensed",
+    "file": "barlow-condensed-500-latin.woff2",
+    "source": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B4-Lwz3bWuYMBYro.woff2",
+    "bytes": 14680,
+    "sha256": "31ff5e6e96a096fde4d78bc838719e69b093db2d0b062b96e423c065a6d1b2b1",
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "family": "Public Sans",
+    "file": "public-sans-latin.woff2",
+    "source": "https://fonts.gstatic.com/l/font?kit=ijw7s572Xtc6ZYQws9YVwllKVG8qX1oyOymuFpnbyC_Zh8OeeDPiznl8SYxlRpb6sgI&skey=d896b51311bb3f4e&v=v21",
+    "bytes": 25320,
+    "sha256": "58f3852278ede1ac8d0bef4a5a9f950c47c76c982dca0fb32d8dcdc866056e3a",
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "OFL-barlow-condensed.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/barlowcondensed/OFL.txt",
+    "bytes": 4377,
+    "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+  },
+  {
+    "file": "OFL-public-sans.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/publicsans/OFL.txt",
+    "bytes": 4390,
+    "sha256": "157a9e77f7580246e97c769490e2e977ae94399f9d30f4556015c41fe8c28bac"
+  }
+]

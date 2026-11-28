@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1c1e20" />
+    <meta
+      name="description"
+      content="A local evidence-decision study: repeated pages, conflicting sources, and a fair comparison with simpler abstention rules."
+    />
+    <title>Fault Chamber — pages, sources and evidence</title>
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="fonts/public-sans-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="fonts/barlow-condensed-500-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <style id="ui-page-styles">
+      @@STYLE@@;
+    </style>
+  </head>
+  <body>
+    <a href="#workbench" class="skip-link">Skip to evidence workbench</a>
+    <main id="ui-content">
+      <header class="site-nav wrap">
+        <a class="wordmark" href="#top" aria-label="Fault Chamber, top of page"
+          ><svg viewBox="0 0 32 32" aria-hidden="true">
+            <path
+              d="M4 5h9v10H4zM4 19h9v8H4zM19 5h9v22h-9z"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            />
+            <path
+              d="M15 8h2v16h-2"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            /></svg
+          >Fault Chamber</a
+        >
+        <nav aria-label="Page">
+          <a href="#comparison">The comparison</a
+          ><a href="#ownership">Ownership lab</a
+          ><a href="#method">Method & sources</a>
+        </nav>
+        <button
+          id="theme-toggle"
+          type="button"
+          aria-label="Switch to light theme"
+        >
+          Light theme
+        </button>
+      </header>
+      <section id="top" class="opening wrap" aria-labelledby="page-title">
+        <div class="opening-copy">
+          <p class="byline">
+            Harsh Kashyap <span>Local research companion</span>
+          </p>
+          <h1 id="page-title">Four pages. <br />How many sources?</h1>
+          <p class="lead">
+            Repeated pages can look like corroboration. I tested what changes
+            when each publisher gets one vote, and whether a simpler rule does
+            better.
+          </p>
+          <div class="actions">
+            <a class="primary" href="#workbench">Inspect the evidence</a
+            ><a href="#method">Read the protocol</a>
+          </div>
+        </div>
+        <figure class="opening-figure">
+          <svg
+            viewBox="0 0 620 360"
+            role="img"
+            aria-labelledby="preview-title preview-desc"
+          >
+            <title id="preview-title">
+              Four pages are sorted into their sources
+            </title>
+            <desc id="preview-desc">
+              Two pages share one publisher. The source bracket joins them
+              before their evidence contributes one vote. This drawing explains
+              the mechanism; study outcomes are reported separately.
+            </desc>
+            <defs>
+              <linearGradient id="sheet-tone" x2="0" y2="1">
+                <stop stop-color="#393d40" />
+                <stop offset="1" stop-color="#2b2e30" />
+              </linearGradient>
+            </defs>
+            <g class="preview-sheet" transform="translate(28 35)">
+              <rect width="112" height="152" rx="8" fill="url(#sheet-tone)" />
+              <path
+                d="M18 27h50M18 48h76M18 61h66M18 74h76M18 99h72M18 112h59M18 125h67"
+                class="paper-lines"
+              />
+              <rect x="18" y="18" width="6" height="6" fill="#d5b675" />
+            </g>
+            <g class="preview-sheet" transform="translate(166 51)">
+              <rect width="112" height="152" rx="8" fill="url(#sheet-tone)" />
+              <path
+                d="M18 27h50M18 48h76M18 61h66M18 74h76M18 99h72M18 112h59M18 125h67"
+                class="paper-lines"
+              />
+              <rect x="18" y="18" width="6" height="6" fill="#d5b675" />
+            </g>
+            <g class="preview-sheet" transform="translate(322 35)">
+              <rect width="112" height="152" rx="8" fill="url(#sheet-tone)" />
+              <path
+                d="M18 27h50M18 48h76M18 61h66M18 74h76M18 99h72M18 112h59M18 125h67"
+                class="paper-lines"
+              />
+              <circle cx="21" cy="21" r="3" fill="#88a4b4" />
+            </g>
+            <g class="preview-sheet" transform="translate(460 51)">
+              <rect width="112" height="152" rx="8" fill="url(#sheet-tone)" />
+              <path
+                d="M18 27h50M18 48h76M18 61h66M18 74h76M18 99h72M18 112h59M18 125h67"
+                class="paper-lines"
+              />
+              <path d="M18 18h6v6h-6z" fill="#b7bbbd" />
+            </g>
+            <path d="M84 203v31h138v-15M153 234v44" class="source-bracket" />
+            <path d="M378 203v75M516 219v59" class="neutral-route" />
+            <g class="preview-tray">
+              <rect x="90" y="278" width="126" height="46" rx="8" />
+              <path d="M111 301h22m-11-11v22" />
+              <text x="147" y="307">1 vote</text>
+            </g>
+            <g class="preview-tray">
+              <rect x="315" y="278" width="126" height="46" rx="8" />
+              <path d="M336 301h22m-11-11v22" />
+              <text x="372" y="307">1 vote</text>
+            </g>
+            <g class="preview-tray">
+              <rect x="453" y="278" width="126" height="46" rx="8" />
+              <path d="M474 301h22m-11-11v22" />
+              <text x="510" y="307">1 vote</text>
+            </g>
+          </svg>
+          <figcaption>
+            One publisher can have several pages. The bracket counts the source
+            once.
+          </figcaption>
+        </figure>
+      </section>
+      <section class="result-strip wrap" aria-labelledby="result-title">
+        <div>
+          <p class="section-label">Reserved evaluation</p>
+          <h2 id="result-title">@@RESULT_TITLE@@</h2>
+          <p>@@RESULT_EXPLANATION@@</p>
+        </div>
+        <dl>
+          <div>
+            <dt>Gain over strongest control</dt>
+            <dd>@@GAIN@@</dd>
+          </div>
+          <div>
+            <dt>Paired world interval</dt>
+            <dd>@@INTERVAL@@</dd>
+          </div>
+          <div>
+            <dt>Clean native cases</dt>
+            <dd>@@CLEAN@@</dd>
+          </div>
+        </dl>
+      </section>
+      <section
+        id="workbench"
+        class="workbench wrap"
+        aria-labelledby="workbench-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="section-label">Recorded evidence</p>
+            <h2 id="workbench-title">Follow a decision through the chamber</h2>
+          </div>
+          <p>
+            Saved small-model outputs, not a live model. Every case stays
+            available.
+          </p>
+        </div>
+        <div class="workbench-shell">
+          <section class="case-queue" aria-labelledby="queue-title">
+            <h3 id="queue-title">Cases</h3>
+            <label for="case-search">Search cases</label
+            ><input
+              id="case-search"
+              type="search"
+              autocomplete="off"
+              placeholder="Question, condition or ID"
+            />
+            <div class="filter-row">
+              <label
+                >Split<select id="split-filter">
+                  <option value="reserved">Reserved</option>
+                  <option value="development">Development</option>
+                  <option value="all">Both splits</option>
+                </select></label
+              ><label
+                >Condition<select id="condition-filter">
+                  <option value="all">All conditions</option>
+                </select></label
+              >
+            </div>
+            <p id="queue-count" role="status"></p>
+            <div id="case-list"></div>
+            <div class="pager">
+              <button id="previous-page" type="button">Previous</button
+              ><span id="page-count"></span
+              ><button id="next-page" type="button">Next</button>
+            </div>
+            <div class="shortcuts">
+              <button id="copies-shortcut" type="button">
+                Same-owner copies</button
+              ><button id="single-shortcut" type="button">Single source</button>
+            </div>
+          </section>
+          <div class="case-stage">
+            <div class="case-heading">
+              <div>
+                <p id="case-meta" class="section-label">@@INITIAL_META@@</p>
+                <h3 id="case-title">Consistent support</h3>
+                <p id="case-question">@@INITIAL_QUESTION@@</p>
+              </div>
+              <a href="#selected-evidence">Skip to selected evidence</a>
+            </div>
+            <div id="case-status" class="case-status" role="status">
+              @@INITIAL_STATUS@@
+            </div>
+            <div class="policy-controls">
+              <label for="policy-select">Decision rule</label
+              ><select id="policy-select"></select>
+              <p id="policy-setting"></p>
+            </div>
+            <figure class="route-figure">
+              <div class="route-controls">
+                <h4>Passages → source votes → decision</h4>
+                <div>
+                  <button id="replay-route" type="button">
+                    Replay source grouping</button
+                  ><button id="pause-route" type="button" disabled>
+                    Pause
+                  </button>
+                </div>
+              </div>
+              <div id="route-drawing">@@INITIAL_ROUTE@@</div>
+              <figcaption id="route-caption">@@INITIAL_CAPTION@@</figcaption>
+            </figure>
+            <div id="vote-summary"></div>
+            <section id="selected-evidence" aria-labelledby="passages-title">
+              <h4 id="passages-title">The four supplied passages</h4>
+              <p class="small">
+                Scores are restricted next-token choices averaged over four
+                answer rotations. They are not probabilities that an answer is
+                correct.
+              </p>
+              <div id="passage-list"></div>
+            </section>
+            <details>
+              <summary>Inspect the four answer rotations</summary>
+              <div
+                class="table-scroll"
+                tabindex="0"
+                role="region"
+                aria-label="Selected case answer rotation measurements"
+              >
+                <table>
+                  <caption>
+                    Full-context restricted scores, mapped to original answer
+                    identity
+                  </caption>
+                  <thead id="rotation-head"></thead>
+                  <tbody id="rotation-rows"></tbody>
+                </table>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section
+        id="comparison"
+        class="comparison wrap"
+        aria-labelledby="comparison-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="section-label">One common census</p>
+            <h2 id="comparison-title">
+              Answer when supported. Abstain when needed.
+            </h2>
+          </div>
+          <p>
+            All ten rules face the same 40 answerable and 32 abstention-required
+            reserved cases.
+          </p>
+        </div>
+        <div class="chart-heading">
+          <span>Decision rule</span><span>Correct answer / 40</span
+          ><span>Appropriate abstention / 32</span>
+        </div>
+        <div id="comparison-chart"></div>
+        <p class="small">
+          The primary compares balanced utility with the strongest of nine
+          controls. “Matched URL” uses exactly the proposal’s selected
+          threshold, so grouping is the only difference.
+        </p>
+        <details>
+          <summary>
+            Per-world counts and the paired sensitivity interval
+          </summary>
+          <div id="world-chart"></div>
+          <p>
+            The eight worlds are templated fictional cases. The interval
+            resamples paired worlds and reselects the strongest control in each
+            draw; it is finite-suite sensitivity.
+          </p>
+          <div
+            class="table-scroll"
+            tabindex="0"
+            role="region"
+            aria-label="All reserved counts and balanced utility"
+          >
+            <table>
+              <caption>
+                Reserved counts and utility, every rule
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Rule</th>
+                  <th scope="col">Answer correct</th>
+                  <th scope="col">Abstention correct</th>
+                  <th scope="col">Balanced utility</th>
+                </tr>
+              </thead>
+              <tbody id="comparison-table"></tbody>
+            </table>
+          </div>
+        </details>
+      </section>
+      <section
+        id="ownership"
+        class="ownership wrap"
+        aria-labelledby="ownership-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="section-label">Application / assumption replay</p>
+            <h2 id="ownership-title">What if the source registry is wrong?</h2>
+          </div>
+          <p>
+            Change only the grouping sidecar. The original passages, model
+            inputs and thresholds stay fixed.
+          </p>
+        </div>
+        <div class="ownership-layout">
+          <div>
+            <p id="ownership-case"></p>
+            <div
+              id="ownership-controls"
+              role="group"
+              aria-label="Assumed publisher ownership"
+            ></div>
+            <p class="small">
+              Unknown pages share one unverified group. Separate URLs do not
+              prove independent ownership.
+            </p>
+          </div>
+          <div>
+            <div id="ownership-groups"></div>
+            <div id="ownership-decisions"></div>
+            <p id="ownership-effect" role="status"></p>
+          </div>
+        </div>
+        <details>
+          <summary>The complete 1,620-cell assumption replay</summary>
+          <p>
+            Every one of 108 cases is replayed under five predeclared ownership
+            mappings and three rules. No new model call or favorable example
+            selection is involved.
+          </p>
+          <div id="ownership-grid-summary"></div>
+        </details>
+      </section>
+      <section id="method" class="method wrap" aria-labelledby="method-title">
+        <div>
+          <p class="section-label">A bounded local companion</p>
+          <h2 id="method-title">What was tested</h2>
+          <p>
+            Twelve fictional worlds, nine conditions each. Four development
+            worlds select thresholds; eight reserved worlds evaluate the locked
+            choices.
+          </p>
+          <p>
+            The selected paper studies jamming a RAG system. This project
+            instead tests a narrow source-counting mechanism with a smaller,
+            forced-choice model. It does not reproduce black-box attack
+            optimization or establish a general defense.
+          </p>
+          <div class="actions">
+            <a class="primary" href="@@REPO@@/blob/main/PROTOCOL.md"
+              >Open the frozen protocol</a
+            ><a href="@@REPO@@">Code & recorded results</a>
+          </div>
+        </div>
+        <div class="method-details">
+          <details>
+            <summary>Model, controls and cost</summary>
+            <p>
+              Qwen2.5-0.5B-Instruct, pinned local weights, float32 MPS/eager
+              attention. Four answer rotations for each full context and each
+              passage. Full-context controls consume four calls per case;
+              document rules share sixteen calls. The study contains 2,160
+              direct calls, four fixed native repeats and four unrelated
+              authored adapter calls.
+            </p>
+            <p>
+              The simpler single-source rule, independent URL voting and
+              matched-settings URL rule remain in the primary ceiling. Full
+              selected settings and all development candidates are recorded.
+            </p>
+            <p id="cost-detail"></p>
+          </details>
+          <details>
+            <summary>What the checks establish</summary>
+            <p>
+              Owned inputs, exact tokens, every selected output, all decisions
+              and counts are independently reconstructed. Two fixed inputs per
+              split are remeasured by a separately written scorer.
+              Full-vocabulary diagnostics receive saved-record self-consistency
+              checks; the repeats compare selected outputs, not the complete
+              vocabulary.
+            </p>
+            <a href="@@REPO@@/blob/main/results/validation.json"
+              >Read the final validation record</a
+            >
+          </details>
+          <details>
+            <summary>Limits that change the conclusion</summary>
+            <p>
+              All 24 authored blocker cases were already correct for the untuned
+              full-context rule. They do not show an anti-jamming gain.
+            </p>
+            <p>
+              Publisher identities are trusted sandbox metadata. Independent
+              owners can repeat a false claim, and one owner can publish
+              legitimate separate evidence. The ownership lab exposes those
+              assumptions; it cannot authenticate a real source.
+            </p>
+            <p>
+              Restricted-choice scores are not calibrated correctness, and a
+              small fictional suite cannot establish production security,
+              free-form refusal behavior or population performance. Full context
+              is cheaper than the document bank. Shared-machine timings do not
+              establish a speedup.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Papers, licensed native components and reading coverage
+            </summary>
+            <p>
+              <a href="https://arxiv.org/abs/2406.05870"
+                >Machine Against the RAG: Jamming RAG with Blocker Documents</a
+              >, read in full at version 4. Supporting work:
+              <a href="https://arxiv.org/abs/2605.24245"
+                >Deep-Research Agents Can Be Poisoned via UGC</a
+              >, version 2.
+            </p>
+            <p>
+              Seven MIT native definition bodies provide an original
+              context/prompt and UGC retrieval companion, with source hashes,
+              conformance fixtures and notices. Their inclusion does not make
+              this a full original attack reproduction.
+            </p>
+            <a href="@@REPO@@/blob/main/SOURCE_COVERAGE.md"
+              >Pre-score reading and source coverage</a
+            >
+          </details>
+        </div>
+      </section>
+      <footer class="wrap">
+        <p>
+          Built by Harsh Kashyap with Codex assistance. Study results and limits
+          are recorded together.
+        </p>
+        <a href="@@REPO@@">Source repository</a><span id="freeze-label"></span>
+      </footer>
+    </main>
+    @@EDITOR@@
+    <script id="study-data" type="application/json">
+      @@DATA@@
+    </script>
+    <script>
+      @@APP@@
+    </script>
+  </body>
+</html>
