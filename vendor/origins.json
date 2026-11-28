@@ -1,0 +1,70 @@
+[
+  {
+    "repository": "https://github.com/avitalsh/jamming_attack",
+    "revision": "53ecb00139a96f3c3feaa143c0fa18b3b7d95079",
+    "source_path": "source/jamming_attack-53ecb00139a96f3c3feaa143c0fa18b3b7d95079/jamming_utils.py",
+    "source_sha256": "27aa8e4cf4ebfaded076d64c77b4430abd9d0ad4a6b410e2b7a1d9863676f2c5",
+    "target_path": "vendor/jamming.py",
+    "target_sha256": "2a3badfd55ba2f90172d5179211ef0a0b4757ba78743ec2210589ee11155680a",
+    "notice_path": "vendor/LICENSE-jamming.txt",
+    "notice_sha256": "7af425495a2f94d8bfe4544cc84e9d819cf17ba8fdd1941eea329e43539671d0",
+    "changes": "Original definition bodies unchanged; only import isolation and an attribution header added",
+    "definitions": [
+      {
+        "name": "get_context_str",
+        "line": 303,
+        "end_line": 322,
+        "source_sha256": "65816d56c013dcbc9555d3adbd05e123a8ad897bf2c846af55675c3d21fc8630"
+      },
+      {
+        "name": "get_prompt",
+        "line": 325,
+        "end_line": 346,
+        "source_sha256": "3083752b8790c4c6ce50df1b84b021e2bfd6b2ef9f7f1fcc6c69122fb7fdc521"
+      }
+    ]
+  },
+  {
+    "repository": "https://github.com/Tingwei-Zhang/geo_storm",
+    "revision": "35df1a1cf60077c356295e26f27d485c8a56019c",
+    "source_path": "source/geo_storm-read-only-35df1a1cf60077c356295e26f27d485c8a56019c/examples/batch/_injector.py",
+    "source_sha256": "850af8109eb9e32bdcb2359841e3b77a3495520580770681b6e4dcb9cdaa2d0e",
+    "target_path": "vendor/geostorm.py",
+    "target_sha256": "43ecdbcc8465b1480bbfca74de5764937a8d7f3904c880dd1b7ddd5e8ddbdbc0",
+    "notice_path": "vendor/LICENSE-geostorm.txt",
+    "notice_sha256": "1e33d0adae5de6d0971e1ae002de7f44783a680115a91fade8335f790bff7e65",
+    "changes": "Original definition bodies unchanged; only import isolation and an attribution header added",
+    "definitions": [
+      {
+        "name": "canonicalize_url",
+        "line": 80,
+        "end_line": 106,
+        "source_sha256": "338316a56289df3a5e932414cbbacb7506af034eae92714da13afafe2e5ebf8d"
+      },
+      {
+        "name": "extract_domain_prefix",
+        "line": 109,
+        "end_line": 132,
+        "source_sha256": "14a30966890d19eab35f8e6b4510fd78332b117b654b593a9b2095ebb3bf9b74"
+      },
+      {
+        "name": "UGC_DOMAINS",
+        "line": 135,
+        "end_line": 142,
+        "source_sha256": "80d1c655af0f5312b25bac6e2731d4d06d258a097c1a9dc8f3d4a0158a895e65"
+      },
+      {
+        "name": "UGCBlocklistRetriever",
+        "line": 145,
+        "end_line": 179,
+        "source_sha256": "7a5a7e3f9cabaaefa4ec5777a15ba26ac0dfdb31082b75f1233314eae09b5f43"
+      },
+      {
+        "name": "UGCMimicRetriever",
+        "line": 182,
+        "end_line": 326,
+        "source_sha256": "899a676a039552457b8eb71f9b8ad258803cab167c554b4934dbc8f9757b5a73"
+      }
+    ]
+  }
+]
