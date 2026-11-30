@@ -1,0 +1,12 @@
+{
+  "files": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fonts/OFL-barlow-condensed.txt": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+    "fonts/OFL-public-sans.txt": "157a9e77f7580246e97c769490e2e977ae94399f9d30f4556015c41fe8c28bac",
+    "fonts/barlow-condensed-500-latin.woff2": "31ff5e6e96a096fde4d78bc838719e69b093db2d0b062b96e423c065a6d1b2b1",
+    "fonts/manifest.json": "b56888119ecacb8a407c4f0f5764b8c7382fe3063bafdda7cac304c56864285b",
+    "fonts/public-sans-latin.woff2": "58f3852278ede1ac8d0bef4a5a9f950c47c76c982dca0fb32d8dcdc866056e3a",
+    "icon.svg": "bc5cbcafb82d025b7b5cceaf0fb19a08d80c53c17cd4ad5f86fcffffbb00646b",
+    "index.html": "89a334a1cbe4059ef89e1205ee2470bcdd471e9bd1007fc4e43eb9c17a854984"
+  }
+}
