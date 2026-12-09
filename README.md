@@ -34,6 +34,6 @@ The builder refuses incomplete or altered bound results. It recounts saved recei
 
 This is a bounded owned-data mechanism study and application, not a full original blocker-optimization reproduction or a general RAG defense. All 24 authored blocker cases were already answered correctly by the untuned native control, so no anti-jamming gain is supported there. The source bracket helps the same-owner-copy contrast; the simpler conflict-aware control still does better overall.
 
-The [frozen protocol](PROTOCOL.md), [claim ledger](CLAIMS.md), [historical reading ledger](SOURCE_COVERAGE.md) and [third-party notices](THIRD_PARTY_NOTICES.md) provide the details. The reading ledger predates scoring; current completion is reported in FINDINGS and EXECUTION. The website visibly credits Codex assistance.
+The [frozen protocol](PROTOCOL.md), [claim ledger](CLAIMS.md), [historical reading ledger](SOURCE_COVERAGE.md) and [third-party notices](THIRD_PARTY_NOTICES.md) provide the details. The reading ledger predates scoring; current completion is reported in FINDINGS and EXECUTION.
 
 The reviewed public release is hosted on GitHub Pages. Official single-run PageSpeed Insights measured performance 99 on mobile and 100 on desktop, with the measured implementation, native/automated accessibility limits and artifact byte boundary recorded in [QUALITY.md](QUALITY.md). No outreach email or application claim follows automatically from these results.
