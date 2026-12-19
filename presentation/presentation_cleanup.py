@@ -39,6 +39,8 @@ def main():
    for a in re.findall(r'<a\b[^>]*>.*?</a>',block,re.I|re.S):
     label=re.sub('<[^>]+>','',a)
     if re.search(r'source|repository|original|code|evidence|research',label,re.I) and not re.search('unslop|damir',a,re.I):links.append(a)
+   # The original application refreshes this research-seal label after editor restores.
+   if re.search(r'id=[\"\']freeze-label[\"\']',block):links.append('<span id="freeze-label"></span>')
    if local_credit:links.append(f'<a href="{html.escape(credit_href)}">Credits</a>')
    return '<footer>'+' · '.join(dict.fromkeys(links))+'</footer>' if links else ''
   new=re.sub(r'<footer\b[^>]*>.*?</footer>',footer,old,flags=re.I|re.S)
