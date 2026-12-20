@@ -14,6 +14,9 @@ The full local execution used Python 3.12.12 and the exact 39-package [lock](req
 
 To recheck the completed original package in its pinned local environment:
 
+
+For the commands below, first use the isolated research checkout described in the [reproduction guide](presentation/REPRODUCING.md). This branch also contains maintained website and publishing changes.
+
 ```sh
 .venv/bin/python -m scripts.check_results development
 .venv/bin/python -m scripts.check_results reserved
